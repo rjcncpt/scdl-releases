@@ -66,8 +66,13 @@ Ordered by what you see or use first in the launcher.
 | **Startup programs** | Starts your own programs or scripts together with the RSI Launcher or with Star Citizen. |
 | **Cache Cleaner** | Deletes outdated shader and graphics driver caches with one click. |
 | **System info** | Shows hardware and graphics values clearly, exportable as a report. |
-| **Overlay (alpha)** | A small bar above the game with live values from the `Game.log`: location, ship, movement, mission with the number of active missions, aUEC and income, server, playtime and recent events. Scan mode reads signatures with a hotkey. |
+| **Overlay (beta)** | A small bar above the game with live values from the `Game.log`: location, ship, movement, mission with the number of active missions, aUEC and income, server, playtime and recent events. Scan mode reads signatures with a hotkey. |
 | **Joysticks and bindings (alpha)** | Deadzone, sensitivity and curves per axis, plus key binding by key press, directly in the `actionmaps.xml`. |
+| **Hangar** | Shows vehicles, pledges, paints and components from your own RSI hangar with spending, purchase history and a detail card per entry. |
+| **PC check (beta)** | Rates hardware and SC settings, sets Vulkan, graphics quality, upscaling and frame rate limit on request, and every change can be undone. |
+| **Search** | One search (Ctrl + S) for functions, blueprints, ships, parts and goods, with answer cards, server status and an SCU calculator. |
+| **Add-ons** | Startup programs, Axes & curves, Key bindings and Overlay can be chosen during setup or installed later. |
+| **Accessibility** | Full keyboard use with visible focus, screen reader labels, reduced motion and the "High contrast" theme. |
 | **Streamer mode** | Blurs personal details such as Windows username, character name and location in the launcher and in the overlay. |
 | **Multilingual interface** | The launcher interface itself is available in German, English, Spanish, French, Italian and Russian. |
 

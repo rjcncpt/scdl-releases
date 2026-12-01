@@ -27,6 +27,11 @@ Ordered by what you see or use first in the launcher, not by technical importanc
 - [Overlay](#overlay)
 - [Joysticks and bindings](#joysticks-and-bindings)
 - [Streamer mode](#streamer-mode)
+- [Hangar](#hangar)
+- [PC check](#pc-check)
+- [Search](#search)
+- [Add-ons](#add-ons)
+- [Accessibility](#accessibility)
 - [What's new](#whats-new)
 - [Interface and window](#interface-and-window)
 - [Command line and diagnostics](#command-line-and-diagnostics)
@@ -309,7 +314,7 @@ Clearly shows relevant system information (hardware, drivers, paths), helpful fo
 
 ## Overlay
 
-### Live bar above the game (alpha)
+### Live bar above the game (beta)
 
 <img width="807" height="413" alt="overlay" src="https://github.com/user-attachments/assets/efb22b50-26ec-4ded-ab3e-2d2c569168c0" />
 
@@ -347,6 +352,56 @@ Blurs personal details: paths containing the Windows username, character name an
 
 ---
 
+## Hangar
+
+### Your RSI hangar inside the SCDL
+
+Shows vehicles, pledges, paints, gear and individually bought components from your own hangar, with key figures, spending per year, purchase history and a detail card per entry (stats, shops, prices). Loadouts can be swapped per slot, and the component list can be saved as an HTML page. The data comes from the hangar CSV and fleet JSON of the Chrome extension "Star Citizen Hangar Extension"; the SCDL only reads it.
+
+**How to reach it:** Title bar icon "Hangar", load data via "More" → "Read data".
+
+---
+
+## PC check
+
+### Check hardware and recommend settings (beta)
+
+Rates hardware, Windows and the SC settings of a channel and gives recommendations. On request the launcher sets Vulkan, graphics quality, upscaling (DLSS or TSR) and the frame rate limit itself; everything else (power plan, page file, driver shader cache and more) is shown as a hint. Before applying, the SCDL creates a backup in Profile backup, and every change can be undone. Nothing is uploaded.
+
+**How to reach it:** SC settings → "Check PC" or System info → "Optimize for Star Citizen".
+
+---
+
+## Search
+
+### One search for everything
+
+Finds launcher functions, settings, blueprints, ships, ship parts, gear and goods, and answers questions such as maintenance and server status. The calculator understands input like `3*32+24 scu` and converts SCU, cSCU and cubic metres. Answer cards link to external sites such as SPViewer, Erkul, UEX Corp and SC-Wiki. The view switches between a full page and a popover.
+
+**How to reach it:** Magnifier in the title bar or Ctrl + S.
+
+---
+
+## Add-ons
+
+### Install extra features on demand
+
+Larger extra modules are add-ons: Startup programs, Axes & curves, Key bindings and Overlay. They are off by default, can be chosen during setup or installed later, removed and updated. All other modules (for example playtime statistics, Cache Cleaner, System info, Hangar) are built into the SCDL and can be switched off individually.
+
+**How to reach it:** Settings → "Add-ons" tab.
+
+---
+
+## Accessibility
+
+### Keyboard use and screen readers
+
+All dialogs keep the focus and give it back afterwards, buttons, dashboard tiles, channel rows and title bar icons show a visible focus ring, and arrow keys move the focus to the next control. Icon buttons have a name and a tooltip that also appears on keyboard focus. With "Reduce motion" enabled in Windows no animations run. Text in the launcher can be selected.
+
+**How to reach it:** Keyboard use is always on.
+
+---
+
 ## What's new
 
 ### Release notes of the installed version
@@ -373,7 +428,7 @@ The launcher interface itself (not the in-game translation) is available in Germ
 
 ### Color scheme
 
-Light or dark appearance, optionally following the system.
+Six themes: UEE dark, Slate, Vice, Graphite, High contrast (maximum colour contrast) and UEE light. Anyone can contribute more themes as a file via pull request.
 
 **How to reach it:** Settings → "Appearance".
 

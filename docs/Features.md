@@ -27,6 +27,11 @@ Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt, nicht nach 
 - [Overlay](#overlay)
 - [Joysticks und Bindings](#joysticks-und-bindings)
 - [Streamer-Modus](#streamer-modus)
+- [Hangar](#hangar)
+- [PC-Check](#pc-check)
+- [Suche](#suche)
+- [Add-ons](#add-ons)
+- [Barrierefreiheit](#barrierefreiheit)
 - [Was ist neu](#was-ist-neu)
 - [Oberfläche und Fenster](#oberfläche-und-fenster)
 - [Kommandozeile und Diagnose](#kommandozeile-und-diagnose)
@@ -309,7 +314,7 @@ Zeigt relevante Systeminformationen (Hardware, Treiber, Pfade) übersichtlich an
 
 ## Overlay
 
-### Live-Leiste über dem Spiel (Alpha)
+### Live-Leiste über dem Spiel (Beta)
 
 <img width="807" height="413" alt="overlay" src="https://github.com/user-attachments/assets/efb22b50-26ec-4ded-ab3e-2d2c569168c0" />
 
@@ -347,6 +352,56 @@ Verwischt persönliche Angaben: Pfade mit dem Windows-Namen, Charaktername und S
 
 ---
 
+## Hangar
+
+### Eigener RSI-Hangar im SCDL
+
+Zeigt Vehikel, Pledges, Lackierungen, Ausrüstung und einzeln gekaufte Komponenten aus dem eigenen Hangar, mit Kennzahlen, Ausgaben je Jahr, Kaufverlauf und Steckbrief je Eintrag (Werte, Shops, Preise). Ausstattung lässt sich je Steckplatz tauschen, die Komponentenliste als HTML-Seite speichern. Die Daten kommen aus der Hangar-CSV und dem Flotten-JSON der Chrome-Erweiterung „Star Citizen Hangar Extension“, der SCDL liest sie nur.
+
+**Wie erreichen:** Titelleisten-Symbol „Hangar“, Daten über „Mehr“ → „Daten einlesen“.
+
+---
+
+## PC-Check
+
+### Hardware prüfen und Einstellungen empfehlen (Beta)
+
+Bewertet Hardware, Windows und die SC-Einstellungen eines Kanals und gibt Empfehlungen. Der Launcher kann Vulkan, Grafikqualität, Upscaling (DLSS oder TSR) und Bildratengrenze auf Wunsch selbst setzen, alles andere (Energieplan, Auslagerungsdatei, Treiber-Shader-Cache u. a.) kommt als Hinweis. Vor dem Übernehmen legt der SCDL eine Sicherung im Profil-Backup an, jede Änderung lässt sich rückgängig machen. Es wird nichts hochgeladen.
+
+**Wie erreichen:** SC-Einstellungen → „PC prüfen“ oder Systeminfo → „Für Star Citizen optimieren“.
+
+---
+
+## Suche
+
+### Eine Suche für alles
+
+Findet Launcher-Funktionen, Einstellungen, Baupläne, Schiffe, Schiffsteile, Ausrüstung und Waren und beantwortet Fragen, etwa zu Wartung und Serverstatus. Der Rechner versteht Eingaben wie `3*32+24 scu` und rechnet SCU, cSCU und Kubikmeter um. Antwortkarten verlinken auf externe Seiten wie SPViewer, Erkul, UEX Corp und SC-Wiki. Die Ansicht wechselt zwischen eigener Seite und Popover.
+
+**Wie erreichen:** Lupe in der Titelleiste oder Strg + S.
+
+---
+
+## Add-ons
+
+### Zusätzliche Funktionen nachinstallieren
+
+Größere Zusatzmodule sind Add-ons: Startprogramme, Achsen & Kurven, Tastenbelegung und Overlay. Sie sind standardmäßig aus, lassen sich im Setup wählen oder später nachinstallieren, entfernen und auf einen neuen Stand bringen. Alle übrigen Module (z. B. Spielstatistik, Cache Cleaner, Systeminfo, Hangar) sind im SCDL enthalten und einzeln abschaltbar.
+
+**Wie erreichen:** Einstellungen → Reiter „Add-Ons“.
+
+---
+
+## Barrierefreiheit
+
+### Bedienung per Tastatur und für Screenreader
+
+Alle Dialoge halten den Fokus und geben ihn danach zurück, Knöpfe, Dashboard-Kacheln, Kanalzeilen und Titelleisten-Symbole zeigen einen sichtbaren Fokusrahmen, Pfeiltasten bewegen den Fokus zum nächsten Bedienelement. Icon-Knöpfe haben einen Namen und einen Tooltip, der auch bei Tastaturfokus erscheint. Bei „Bewegung reduzieren“ in Windows laufen keine Animationen. Text im Launcher lässt sich markieren.
+
+**Wie erreichen:** Die Tastaturbedienung ist immer aktiv.
+
+---
+
 ## Was ist neu
 
 ### Release-Notizen der installierten Fassung
@@ -373,7 +428,7 @@ Die Launcher-Oberfläche selbst (nicht die Spielübersetzung) gibt es auf Deutsc
 
 ### Farbschema
 
-Helles oder dunkles Erscheinungsbild, folgt wahlweise dem System.
+Sechs Themes: UEE dunkel, Schiefer, Vice, Graphit, Hoher Kontrast (maximale Farbkontraste) und UEE hell. Weitere Themes kann jeder per Pull Request als Datei beisteuern.
 
 **Wie erreichen:** Einstellungen → „Erscheinungsbild".
 

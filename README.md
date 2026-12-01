@@ -66,8 +66,13 @@ Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt.
 | **Startprogramme** | Startet eigene Programme oder Skripte zusammen mit dem RSI Launcher oder mit Star Citizen. |
 | **Cache Cleaner** | Löscht veraltete Shader- und Grafiktreiber-Caches mit einem Klick. |
 | **Systeminfo** | Zeigt Hardware- und Grafikwerte übersichtlich an, exportierbar als Bericht. |
-| **Overlay (Alpha)** | Kleine Leiste über dem Spiel mit Live-Werten aus der `Game.log`: Ort, Schiff, Fortbewegung, Mission mit Anzahl aktiver Missionen, aUEC und Einnahmen, Server, Spielzeit und letzte Ereignisse. Der Scan-Modus liest Signaturen per Tastenkürzel. |
+| **Overlay (Beta)** | Kleine Leiste über dem Spiel mit Live-Werten aus der `Game.log`: Ort, Schiff, Fortbewegung, Mission mit Anzahl aktiver Missionen, aUEC und Einnahmen, Server, Spielzeit und letzte Ereignisse. Der Scan-Modus liest Signaturen per Tastenkürzel. |
 | **Joysticks und Bindings (Alpha)** | Totzone, Empfindlichkeit und Kurven je Achse sowie Tastenbelegung per Tastendruck, direkt in der `actionmaps.xml`. |
+| **Hangar** | Zeigt Vehikel, Pledges, Lackierungen und Komponenten aus dem eigenen RSI-Hangar mit Ausgaben, Kaufverlauf und Steckbrief je Eintrag. |
+| **PC-Check (Beta)** | Bewertet Hardware und SC-Einstellungen, setzt Vulkan, Grafikqualität, Upscaling und Bildratengrenze auf Wunsch selbst und macht jede Änderung rückgängig. |
+| **Suche** | Eine Suche (Strg + S) für Funktionen, Baupläne, Schiffe, Teile und Waren, mit Antwortkarten, Serverstatus und SCU-Rechner. |
+| **Add-ons** | Startprogramme, Achsen & Kurven, Tastenbelegung und Overlay lassen sich im Setup wählen oder später nachinstallieren. |
+| **Barrierefreiheit** | Vollständige Tastaturbedienung mit sichtbarem Fokus, Screenreader-Beschriftungen, reduzierte Bewegung und das Theme „Hoher Kontrast“. |
 | **Streamer-Modus** | Verwischt persönliche Angaben wie Windows-Name, Charaktername und Standort im Launcher und im Overlay. |
 | **Mehrsprachige Oberfläche** | Die Launcher-Oberfläche selbst gibt es auf Deutsch, Englisch, Spanisch, Französisch, Italienisch und Russisch. |
 
