@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/f6c308b8-b271-4a57-b3f2-2594423122da" />
+  <img width="1254" height="776" alt="image" src="https://www.sc-deutsch-launcher.de/img/screenshots/themes/uee-dark.png" />
 </p>
 
 ---
