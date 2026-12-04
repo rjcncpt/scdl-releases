@@ -1,4 +1,4 @@
-<h1 align="center">SC Desktop Launcher (SCDL)</h1>
+<h1 align="center">SC Desktop Launcher & SC Telemetry App</h1>
 
 <p align="center">
   🌐 <a href="README.md">Deutsch</a> · <strong>English</strong>
