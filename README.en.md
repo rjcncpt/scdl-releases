@@ -48,33 +48,46 @@ The SCDL has been an active German community project since December 25, 2025, an
 
 For everyone who wants to play Star Citizen with useful information in the game texts, such as blueprints and additional item details, and with a community translation. No technical knowledge is required: the first-run wizard finds your installation, suggests the right channel, and sets up the rest by itself.
 
+## SC Telemetry (beta)
+
+Star Citizen comes with its own telemetry interface. SC Telemetry reads it and shows health, ship, systems and weapons live: as cards in the launcher, as an overlay on top of the game or in the browser of a tablet or phone. Game files and game memory stay untouched, nothing goes to the internet.
+
+In the overlay you place cards per category freely on your screen and adjust their look. Clicks pass through to the game.
+
+<p align="center">
+  <a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-overlay.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-overlay.webp" width="900" alt="SC Telemetry: setting up the overlay"></a>
+</p>
+
+Install it under Settings → "Add-ons". Details: [docs/Features.en.md](docs/Features.en.md#sc-telemetry).
+
 ## Key features at a glance
 
 Ordered by what you see or use first in the launcher.
 
-| | |
-|---|---|
-| **Dashboard** | Info column and tiles in the main window: channel status, playtime, blueprint progress and more at a glance, freely configurable. |
-| **Automatic translation** | Finds the Star Citizen installation, installs a translation from the catalog or from a custom source, and keeps it up to date through a background schedule. |
-| **Multi-channel support** | LIVE, HOTFIX, PTU and TECH-PREVIEW run separately, each with its own language source. A traffic-light status in the window and in the tray icon shows what is up to date, outdated or not set up. |
-| **Blueprint patching** | Automatically builds blueprint and mission details into the mission texts, including a progress list for blueprints already obtained, read from the `Game.log`. |
-| **Quiet background operation** | Checks for and installs updates automatically without disturbing the running game, and backs off cleanly when servers are down. |
-| **Profile backup** | Backs up key bindings and other user data per channel as a ZIP, with its own rotation and restore. |
-| **Playtime statistics** | Evaluates the `Game.log` and shows playtime, ships, missions and other metrics. |
-| **Troubleshooting** | Read-only system scan, path repair, and an error report as a ZIP for support. |
-| **SC settings** | Graphics, display and upscaling options per channel, without starting the game. |
-| **Startup programs** | Starts your own programs or scripts together with the RSI Launcher or with Star Citizen. |
-| **Cache Cleaner** | Deletes outdated shader and graphics driver caches with one click. |
-| **System info** | Shows hardware and graphics values clearly, exportable as a report. |
-| **Overlay (beta)** | A small bar above the game with live values from the `Game.log`: location, ship, movement, mission with the number of active missions, aUEC and income, server, playtime and recent events. Scan mode reads signatures with a hotkey. |
-| **Joysticks and bindings (alpha)** | Deadzone, sensitivity and curves per axis, plus key binding by key press, directly in the `actionmaps.xml`. |
-| **Hangar** | Shows vehicles, pledges, paints and components from your own RSI hangar with spending, purchase history and a detail card per entry. |
-| **PC check (beta)** | Rates hardware and SC settings, sets Vulkan, graphics quality, upscaling and frame rate limit on request, and every change can be undone. |
-| **Search** | One search (Ctrl + S) for functions, blueprints, ships, parts and goods, with answer cards, server status and an SCU calculator. |
-| **Add-ons** | Startup programs, Axes & curves, Key bindings and Overlay can be chosen during setup or installed later. |
-| **Accessibility** | Full keyboard use with visible focus, screen reader labels, reduced motion and the "High contrast" theme. |
-| **Streamer mode** | Blurs personal details such as Windows username, character name and location in the launcher and in the overlay. |
-| **Multilingual interface** | The launcher interface itself is available in German, English, Spanish, French, Italian and Russian. |
+| | | |
+|---|---|---|
+| **Dashboard** | Info column and tiles in the main window: channel status, playtime, blueprint progress and more at a glance, freely configurable. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-dashboard.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-dashboard.webp" width="160" alt="Dashboard"></a> |
+| **Automatic translation** | Finds the Star Citizen installation, installs a translation from the catalog or from a custom source, and keeps it up to date through a background schedule. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-einstellungen-sprachen.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-einstellungen-sprachen.webp" width="160" alt="Automatic translation"></a> |
+| **Multi-channel support** | LIVE, HOTFIX, PTU and TECH-PREVIEW run separately, each with its own language source. A traffic-light status in the window and in the tray icon shows what is up to date, outdated or not set up. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-ui.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-ui.webp" width="160" alt="Multi-channel support"></a> |
+| **Blueprint patching** | Automatically builds blueprint and mission details into the mission texts, including a progress list for blueprints already obtained, read from the `Game.log`. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-injections-bauplaene.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-injections-bauplaene.webp" width="160" alt="Blueprint patching"></a> |
+| **Quiet background operation** | Checks for and installs updates automatically without disturbing the running game, and backs off cleanly when servers are down. | |
+| **Profile backup** | Backs up key bindings and other user data per channel as a ZIP, with its own rotation and restore. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-profil-backup.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-profil-backup.webp" width="160" alt="Profile backup"></a> |
+| **Playtime statistics** | Evaluates the `Game.log` and shows playtime, ships, missions and other metrics. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-spielstatistiken.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-spielstatistiken.webp" width="160" alt="Playtime statistics"></a> |
+| **Troubleshooting** | Read-only system scan, path repair, and an error report as a ZIP for support. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-problemanalyse.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-problemanalyse.webp" width="160" alt="Troubleshooting"></a> |
+| **SC settings** | Graphics, display and upscaling options per channel, without starting the game. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-einstellungen.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-einstellungen.webp" width="160" alt="SC settings"></a> |
+| **Startup programs** | Starts your own programs or scripts together with the RSI Launcher or with Star Citizen. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp" width="160" alt="Startup programs"></a> |
+| **Cache Cleaner** | Deletes outdated shader and graphics driver caches with one click. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-cache-cleaner.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-cache-cleaner.webp" width="160" alt="Cache Cleaner"></a> |
+| **System info** | Shows hardware and graphics values clearly, exportable as a report. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-systeminfo.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-systeminfo.webp" width="160" alt="System info"></a> |
+| **Overlay (beta)** | A small bar above the game with live values from the `Game.log`: location, ship, movement, mission with the number of active missions, aUEC and income, server, playtime and recent events. Scan mode reads signatures with a hotkey. | |
+| **SC Telemetry (beta)** | Live values from Star Citizen's telemetry: character, ship, systems and weapons as live cards, as an overlay on top of the game or in the browser of a tablet or phone. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-live-karten.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-live-karten.webp" width="160" alt="SC Telemetry (beta)"></a> |
+| **Joysticks and bindings (alpha)** | Deadzone, sensitivity and curves per axis, plus key binding by key press, directly in the `actionmaps.xml`. | |
+| **Hangar** | Shows vehicles, pledges, paints and components from your own RSI hangar with spending, purchase history and a detail card per entry. | |
+| **PC check (beta)** | Rates hardware and SC settings, sets Vulkan, graphics quality, upscaling and frame rate limit on request, and every change can be undone. | |
+| **Search** | One search (Ctrl + S) for functions, blueprints, ships, parts and goods, with answer cards, server status and an SCU calculator. | |
+| **Add-ons** | Startup programs, Axes & curves, Key bindings, Overlay and SC Telemetry can be chosen during setup or installed later. | |
+| **Accessibility** | Full keyboard use with visible focus, screen reader labels, reduced motion and the "High contrast" theme. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png" width="160" alt="Accessibility"></a> |
+| **Streamer mode** | Blurs personal details such as Windows username, character name and location in the launcher and in the overlay. | |
+| **Multilingual interface** | The launcher interface itself is available in German, English, Spanish, French, Italian and Russian. | |
 
 The complete list with screenshots and explanations is in **[docs/Features.en.md](docs/Features.en.md)**.
 

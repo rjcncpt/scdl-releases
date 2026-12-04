@@ -25,6 +25,7 @@ Ordered by what you see or use first in the launcher, not by technical importanc
 - [Cache Cleaner](#cache-cleaner)
 - [System info](#system-info)
 - [Overlay](#overlay)
+- [SC Telemetry](#sc-telemetry)
 - [Joysticks and bindings](#joysticks-and-bindings)
 - [Streamer mode](#streamer-mode)
 - [Hangar](#hangar)
@@ -115,6 +116,8 @@ Green, yellow, red or gray shows at a glance, separately for each channel, wheth
 A power switch directly on the channel header to quickly turn a translation on or off without opening the settings.
 
 **How to reach it:** Settings → enable the module switch "Channel quick switch" (off by default), then use the switch on the channel header.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-installationen-schalter.webp"><img width="900" alt="Channel quick switch" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-installationen-schalter.webp" /></a>
 
 ---
 
@@ -324,6 +327,26 @@ A small bar, always in the foreground: location, ship, movement, mission with th
 
 ---
 
+## SC Telemetry
+
+### Live values from the game (Beta)
+
+<img width="1507" height="906" alt="SC Telemetry: live cards" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-live-karten.webp" />
+
+Reads the telemetry interface that Star Citizen itself provides on your PC and shows the values continuously: character (health, oxygen, hunger, thirst, body temperature, heart rate, environment), ship (landing gear, VTOL, lights, speed, altitude, heading, G-force, fuel, boost), systems (power, warnings, flight assists, doors) and weapons (weapon group, readiness, countermeasures). Game files and game memory stay untouched, nothing goes to the internet.
+
+- **Live cards:** large cards with a ring or compact mini cards. If the game is not sending a value right now, for example outside a ship, the card stays empty.
+- **Overlay:** place cards per category freely on an image of your screen; they snap to edges and to each other. Size, spacing, opacity, colours and borders are adjustable. The overlay never takes focus from the game, clicks pass through. With "Preview" you can set it up without the game running.
+- **Tablet or phone:** view the values in the browser of a device on your home network, connected by QR code and access key, view only. Off by default.
+- **Actions:** trigger a fixed, short list of ship commands such as lights, landing gear, VTOL, ping or star map. Off by default, critical commands are not included.
+- **Diagnostics and help:** shows whether telemetry is enabled in the game and data arrives, and walks through the most common causes. The launcher adds the required line to the `user.cfg` itself.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-overlay.webp"><img width="900" alt="SC Telemetry overlay" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-overlay.webp" /></a>
+
+**How to reach it:** Settings → "Add-ons" tab → install SC Telemetry, then the "SC Telemetry" title bar icon.
+
+---
+
 ## Joysticks and bindings
 
 ### Axes, curves and error analysis (alpha)
@@ -386,7 +409,7 @@ Finds launcher functions, settings, blueprints, ships, ship parts, gear and good
 
 ### Install extra features on demand
 
-Larger extra modules are add-ons: Startup programs, Axes & curves, Key bindings and Overlay. They are off by default, can be chosen during setup or installed later, removed and updated. All other modules (for example playtime statistics, Cache Cleaner, System info, Hangar) are built into the SCDL and can be switched off individually.
+Larger extra modules are add-ons: Startup programs, Axes & curves, Key bindings, Overlay and SC Telemetry. They are off by default, can be chosen during setup or installed later, removed and updated. All other modules (for example playtime statistics, Cache Cleaner, System info, Hangar) are built into the SCDL and can be switched off individually.
 
 **How to reach it:** Settings → "Add-ons" tab.
 
@@ -400,6 +423,8 @@ All dialogs keep the focus and give it back afterwards, buttons, dashboard tiles
 
 **How to reach it:** Keyboard use is always on.
 
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png"><img width="900" alt="High contrast theme" src="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png" /></a>
+
 ---
 
 ## What's new
@@ -409,6 +434,8 @@ All dialogs keep the focus and give it back afterwards, buttons, dashboard tiles
 Shows the bundled page with the changes in this version. It is part of the program itself; nothing is loaded from the internet.
 
 **How to reach it:** Appears once by itself after an update; any time via the bell in the title bar.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-was-ist-neu.webp"><img width="900" alt="What's new" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-was-ist-neu.webp" /></a>
 
 ---
 
@@ -453,6 +480,8 @@ The launcher can be controlled without a window and without a tray icon via the 
 Pressing F12 in the main window opens a self-test for system, configuration, paths and server reachability. Helpful for bug reports.
 
 **How to reach it:** Main window → F12 → "Run checks" → "Export".
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-debug-console.webp"><img width="900" alt="Debug console" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-debug-console.webp" /></a>
 
 ### Activity log
 

@@ -25,6 +25,7 @@ Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt, nicht nach 
 - [Cache Cleaner](#cache-cleaner)
 - [Systeminfo](#systeminfo)
 - [Overlay](#overlay)
+- [SC Telemetrie](#sc-telemetrie)
 - [Joysticks und Bindings](#joysticks-und-bindings)
 - [Streamer-Modus](#streamer-modus)
 - [Hangar](#hangar)
@@ -115,6 +116,8 @@ Grün, Gelb, Rot oder Grau zeigt je Kanal getrennt auf einen Blick, ob eine Übe
 Ein Power-Schalter direkt am Kanal-Header, um eine Übersetzung schnell an- oder abzuschalten, ohne die Einstellungen zu öffnen.
 
 **Wie erreichen:** Einstellungen → Modul-Schalter „Kanal-Schnellschalter" aktivieren (standardmäßig aus), danach Schalter am Kanal-Header.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-installationen-schalter.webp"><img width="900" alt="Kanal-Schnellschalter" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-installationen-schalter.webp" /></a>
 
 ---
 
@@ -324,6 +327,26 @@ Kleine Leiste, immer im Vordergrund: Ort, Schiff, Fortbewegung, Mission mit Anza
 
 ---
 
+## SC Telemetrie
+
+### Live-Werte aus dem Spiel (Beta)
+
+<img width="1507" height="906" alt="SC Telemetrie: Live-Karten" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-live-karten.webp" />
+
+Liest die Telemetrie-Schnittstelle, die Star Citizen selbst auf deinem PC bereitstellt, und zeigt die Werte laufend an: Charakter (Gesundheit, Sauerstoff, Hunger, Durst, Körpertemperatur, Herzfrequenz, Umgebung), Schiff (Fahrwerk, VTOL, Licht, Geschwindigkeit, Höhe, Kurs, G-Kraft, Treibstoff, Boost), Systeme (Strom, Warnungen, Flugassistenten, Türen) und Waffen (Waffengruppe, Bereitschaft, Gegenmaßnahmen). Spieldateien und Spielspeicher bleiben unberührt, nichts geht ins Internet.
+
+- **Live-Karten:** große Karten mit Ring oder kompakte Mini-Karten. Liefert das Spiel einen Wert gerade nicht, etwa außerhalb des Schiffs, bleibt die Karte leer.
+- **Overlay:** Karten je Kategorie frei auf einem Abbild deines Bildschirms platzieren, sie rasten an Rändern und aneinander ein. Größe, Abstand, Deckkraft, Farben und Rahmen sind einstellbar. Das Overlay nimmt dem Spiel nie den Fokus, Klicks gehen durch. Mit „Vorschau“ auch ohne laufendes Spiel einrichten.
+- **Tablet oder Telefon:** die Werte im Browser eines Geräts im Heimnetz ansehen, verbunden per QR-Code und Zugangsschlüssel, nur zum Ansehen. Aus per Vorgabe.
+- **Aktionen:** eine feste, kurze Liste von Schiffsbefehlen auslösen, etwa Licht, Fahrwerk, VTOL, Ping oder Sternenkarte. Aus per Vorgabe, kritische Befehle sind nicht dabei.
+- **Diagnose und Hilfe:** zeigt, ob die Telemetrie im Spiel eingeschaltet ist und Daten ankommen, und führt durch die häufigsten Ursachen. Die nötige Zeile in der `user.cfg` trägt der Launcher selbst ein.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp"><img width="900" alt="SC Telemetrie: Overlay" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp" /></a>
+
+**Wie erreichen:** Einstellungen → Reiter „Add-Ons“ → SC Telemetrie installieren, danach Titelleisten-Symbol „SC Telemetrie“.
+
+---
+
 ## Joysticks und Bindings
 
 ### Achsen, Kurven und Fehleranalyse (Alpha)
@@ -386,7 +409,7 @@ Findet Launcher-Funktionen, Einstellungen, Baupläne, Schiffe, Schiffsteile, Aus
 
 ### Zusätzliche Funktionen nachinstallieren
 
-Größere Zusatzmodule sind Add-ons: Startprogramme, Achsen & Kurven, Tastenbelegung und Overlay. Sie sind standardmäßig aus, lassen sich im Setup wählen oder später nachinstallieren, entfernen und auf einen neuen Stand bringen. Alle übrigen Module (z. B. Spielstatistik, Cache Cleaner, Systeminfo, Hangar) sind im SCDL enthalten und einzeln abschaltbar.
+Größere Zusatzmodule sind Add-ons: Startprogramme, Achsen & Kurven, Tastenbelegung, Overlay und SC Telemetrie. Sie sind standardmäßig aus, lassen sich im Setup wählen oder später nachinstallieren, entfernen und auf einen neuen Stand bringen. Alle übrigen Module (z. B. Spielstatistik, Cache Cleaner, Systeminfo, Hangar) sind im SCDL enthalten und einzeln abschaltbar.
 
 **Wie erreichen:** Einstellungen → Reiter „Add-Ons“.
 
@@ -400,6 +423,8 @@ Alle Dialoge halten den Fokus und geben ihn danach zurück, Knöpfe, Dashboard-K
 
 **Wie erreichen:** Die Tastaturbedienung ist immer aktiv.
 
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png"><img width="900" alt="Theme Hoher Kontrast" src="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png" /></a>
+
 ---
 
 ## Was ist neu
@@ -409,6 +434,8 @@ Alle Dialoge halten den Fokus und geben ihn danach zurück, Knöpfe, Dashboard-K
 Zeigt die mitgelieferte Seite mit den Neuerungen dieser Version. Liegt im Programm selbst, es wird nichts aus dem Netz geladen.
 
 **Wie erreichen:** Erscheint nach einem Update einmal von selbst; jederzeit über die Glocke in der Titelleiste.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-was-ist-neu.webp"><img width="900" alt="Was ist neu" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-was-ist-neu.webp" /></a>
 
 ---
 
@@ -453,6 +480,8 @@ Der Launcher lässt sich ohne Fenster und ohne Tray-Symbol per Kommandozeile ste
 Mit F12 im Hauptfenster öffnet sich ein Selbsttest für System, Konfiguration, Pfade und Server-Erreichbarkeit. Hilfreich für Bug-Reports.
 
 **Wie erreichen:** Hauptfenster → F12 → „Checks ausführen" → „Exportieren".
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-debug-console.webp"><img width="900" alt="Debug Console" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-debug-console.webp" /></a>
 
 ### Aktivitätsprotokoll
 

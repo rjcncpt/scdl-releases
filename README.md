@@ -48,33 +48,46 @@ Der SCDL ist seit dem 25. Dezember 2025 als deutsches Community-Projekt aktiv un
 
 Für alle, die die Spieltexte in Star Citizen mit sinnvollen Informationen wie Baupläne, Item-Zusatzangaben und mit einer Community-Übersetzung spielen wollen. Technisches Vorwissen braucht es dafür nicht: Der Ersteinrichtungs-Assistent findet die Installation, schlägt den passenden Kanal vor und richtet den Rest von selbst ein.
 
+## SC Telemetrie (Beta)
+
+Star Citizen bringt eine eigene Telemetrie-Schnittstelle mit. SC Telemetrie liest sie und zeigt Gesundheit, Schiff, Systeme und Waffen live an: als Karten im Launcher, als Overlay über dem Spiel oder im Browser von Tablet und Telefon. Spieldateien und Spielspeicher bleiben unberührt, nichts geht ins Internet.
+
+Im Overlay platzierst du die Karten je Kategorie frei auf deinem Bildschirm und passt ihr Aussehen an. Klicks gehen durch ans Spiel.
+
+<p align="center">
+  <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp" width="900" alt="SC Telemetrie: Overlay einrichten"></a>
+</p>
+
+Installieren unter Einstellungen → „Add-Ons“. Alle Details: [docs/Features.md](docs/Features.md#sc-telemetrie).
+
 ## Kernfunktionen im Überblick
 
 Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt.
 
-| | |
-|---|---|
-| **Dashboard** | Info-Spalte und Kacheln im Hauptfenster: Kanal-Status, Spielzeit, Bauplan-Fortschritt und mehr auf einen Blick, frei zusammenstellbar. |
-| **Automatische Übersetzung** | Findet die Star-Citizen-Installation, installiert eine Übersetzung aus dem Katalog oder einer eigenen Quelle und hält sie über einen Hintergrund-Takt aktuell. |
-| **Mehrkanalunterstützung** | LIVE, HOTFIX, PTU und TECH-PREVIEW laufen getrennt, jeweils mit eigener Sprachquelle. Ampelstatus im Fenster und im Tray-Icon zeigt, was aktuell, veraltet oder nicht eingerichtet ist. |
-| **Baupläne-Patching** | Baut Bauplan- und Missionsdetails automatisch in die Missionstexte ein, inklusive Fortschrittsliste für bereits erspielte Baupläne aus der `Game.log`. |
-| **Leiser Hintergrundbetrieb** | Prüft und installiert Updates automatisch, ohne das laufende Spiel zu stören, und zieht sich bei Serverausfällen sauber zurück. |
-| **Profil-Backup** | Sichert Tastenbelegungen und weitere Nutzerdaten je Kanal als ZIP, mit eigener Rotation und Wiederherstellung. |
-| **Spielzeit-Statistik** | Wertet die `Game.log` aus und zeigt Spielzeit, Schiffe, Missionen und weitere Kennzahlen. |
-| **Problembehandlung** | Read-only Systemscan, Pfad-Reparatur und Fehlerbericht als ZIP für den Support. |
-| **SC-Einstellungen** | Grafik-, Anzeige- und Upscaling-Optionen je Kanal, ohne das Spiel zu starten. |
-| **Startprogramme** | Startet eigene Programme oder Skripte zusammen mit dem RSI Launcher oder mit Star Citizen. |
-| **Cache Cleaner** | Löscht veraltete Shader- und Grafiktreiber-Caches mit einem Klick. |
-| **Systeminfo** | Zeigt Hardware- und Grafikwerte übersichtlich an, exportierbar als Bericht. |
-| **Overlay (Beta)** | Kleine Leiste über dem Spiel mit Live-Werten aus der `Game.log`: Ort, Schiff, Fortbewegung, Mission mit Anzahl aktiver Missionen, aUEC und Einnahmen, Server, Spielzeit und letzte Ereignisse. Der Scan-Modus liest Signaturen per Tastenkürzel. |
-| **Joysticks und Bindings (Alpha)** | Totzone, Empfindlichkeit und Kurven je Achse sowie Tastenbelegung per Tastendruck, direkt in der `actionmaps.xml`. |
-| **Hangar** | Zeigt Vehikel, Pledges, Lackierungen und Komponenten aus dem eigenen RSI-Hangar mit Ausgaben, Kaufverlauf und Steckbrief je Eintrag. |
-| **PC-Check (Beta)** | Bewertet Hardware und SC-Einstellungen, setzt Vulkan, Grafikqualität, Upscaling und Bildratengrenze auf Wunsch selbst und macht jede Änderung rückgängig. |
-| **Suche** | Eine Suche (Strg + S) für Funktionen, Baupläne, Schiffe, Teile und Waren, mit Antwortkarten, Serverstatus und SCU-Rechner. |
-| **Add-ons** | Startprogramme, Achsen & Kurven, Tastenbelegung und Overlay lassen sich im Setup wählen oder später nachinstallieren. |
-| **Barrierefreiheit** | Vollständige Tastaturbedienung mit sichtbarem Fokus, Screenreader-Beschriftungen, reduzierte Bewegung und das Theme „Hoher Kontrast“. |
-| **Streamer-Modus** | Verwischt persönliche Angaben wie Windows-Name, Charaktername und Standort im Launcher und im Overlay. |
-| **Mehrsprachige Oberfläche** | Die Launcher-Oberfläche selbst gibt es auf Deutsch, Englisch, Spanisch, Französisch, Italienisch und Russisch. |
+| | | |
+|---|---|---|
+| **Dashboard** | Info-Spalte und Kacheln im Hauptfenster: Kanal-Status, Spielzeit, Bauplan-Fortschritt und mehr auf einen Blick, frei zusammenstellbar. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-dashboard.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-dashboard.webp" width="160" alt="Dashboard"></a> |
+| **Automatische Übersetzung** | Findet die Star-Citizen-Installation, installiert eine Übersetzung aus dem Katalog oder einer eigenen Quelle und hält sie über einen Hintergrund-Takt aktuell. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-einstellungen-sprachen.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-einstellungen-sprachen.webp" width="160" alt="Automatische Übersetzung"></a> |
+| **Mehrkanalunterstützung** | LIVE, HOTFIX, PTU und TECH-PREVIEW laufen getrennt, jeweils mit eigener Sprachquelle. Ampelstatus im Fenster und im Tray-Icon zeigt, was aktuell, veraltet oder nicht eingerichtet ist. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-ui.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-ui.webp" width="160" alt="Mehrkanalunterstützung"></a> |
+| **Baupläne-Patching** | Baut Bauplan- und Missionsdetails automatisch in die Missionstexte ein, inklusive Fortschrittsliste für bereits erspielte Baupläne aus der `Game.log`. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-injections-bauplaene.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-injections-bauplaene.webp" width="160" alt="Baupläne-Patching"></a> |
+| **Leiser Hintergrundbetrieb** | Prüft und installiert Updates automatisch, ohne das laufende Spiel zu stören, und zieht sich bei Serverausfällen sauber zurück. | |
+| **Profil-Backup** | Sichert Tastenbelegungen und weitere Nutzerdaten je Kanal als ZIP, mit eigener Rotation und Wiederherstellung. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-profil-backup.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-profil-backup.webp" width="160" alt="Profil-Backup"></a> |
+| **Spielzeit-Statistik** | Wertet die `Game.log` aus und zeigt Spielzeit, Schiffe, Missionen und weitere Kennzahlen. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-spielstatistiken.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-spielstatistiken.webp" width="160" alt="Spielzeit-Statistik"></a> |
+| **Problembehandlung** | Read-only Systemscan, Pfad-Reparatur und Fehlerbericht als ZIP für den Support. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-problemanalyse.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-problemanalyse.webp" width="160" alt="Problembehandlung"></a> |
+| **SC-Einstellungen** | Grafik-, Anzeige- und Upscaling-Optionen je Kanal, ohne das Spiel zu starten. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-einstellungen.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-einstellungen.webp" width="160" alt="SC-Einstellungen"></a> |
+| **Startprogramme** | Startet eigene Programme oder Skripte zusammen mit dem RSI Launcher oder mit Star Citizen. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp" width="160" alt="Startprogramme"></a> |
+| **Cache Cleaner** | Löscht veraltete Shader- und Grafiktreiber-Caches mit einem Klick. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-cache-cleaner.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-cache-cleaner.webp" width="160" alt="Cache Cleaner"></a> |
+| **Systeminfo** | Zeigt Hardware- und Grafikwerte übersichtlich an, exportierbar als Bericht. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-systeminfo.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-systeminfo.webp" width="160" alt="Systeminfo"></a> |
+| **Overlay (Beta)** | Kleine Leiste über dem Spiel mit Live-Werten aus der `Game.log`: Ort, Schiff, Fortbewegung, Mission mit Anzahl aktiver Missionen, aUEC und Einnahmen, Server, Spielzeit und letzte Ereignisse. Der Scan-Modus liest Signaturen per Tastenkürzel. | |
+| **SC Telemetrie (Beta)** | Live-Werte aus der Telemetrie von Star Citizen: Charakter, Schiff, Systeme und Waffen als Live-Karten, als Overlay über dem Spiel oder im Browser von Tablet und Telefon. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-live-karten.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-live-karten.webp" width="160" alt="SC Telemetrie (Beta)"></a> |
+| **Joysticks und Bindings (Alpha)** | Totzone, Empfindlichkeit und Kurven je Achse sowie Tastenbelegung per Tastendruck, direkt in der `actionmaps.xml`. | |
+| **Hangar** | Zeigt Vehikel, Pledges, Lackierungen und Komponenten aus dem eigenen RSI-Hangar mit Ausgaben, Kaufverlauf und Steckbrief je Eintrag. | |
+| **PC-Check (Beta)** | Bewertet Hardware und SC-Einstellungen, setzt Vulkan, Grafikqualität, Upscaling und Bildratengrenze auf Wunsch selbst und macht jede Änderung rückgängig. | |
+| **Suche** | Eine Suche (Strg + S) für Funktionen, Baupläne, Schiffe, Teile und Waren, mit Antwortkarten, Serverstatus und SCU-Rechner. | |
+| **Add-ons** | Startprogramme, Achsen & Kurven, Tastenbelegung, Overlay und SC Telemetrie lassen sich im Setup wählen oder später nachinstallieren. | |
+| **Barrierefreiheit** | Vollständige Tastaturbedienung mit sichtbarem Fokus, Screenreader-Beschriftungen, reduzierte Bewegung und das Theme „Hoher Kontrast“. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png" width="160" alt="Barrierefreiheit"></a> |
+| **Streamer-Modus** | Verwischt persönliche Angaben wie Windows-Name, Charaktername und Standort im Launcher und im Overlay. | |
+| **Mehrsprachige Oberfläche** | Die Launcher-Oberfläche selbst gibt es auf Deutsch, Englisch, Spanisch, Französisch, Italienisch und Russisch. | |
 
 Die vollständige Liste mit Screenshots und Erklärung steht in **[docs/Features.md](docs/Features.md)**.
 
