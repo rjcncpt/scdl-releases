@@ -1,4 +1,4 @@
-<h1 align="center">SC Desktop Launcher & SC Telemetry App</h1>
+<h1 align="center">SC Desktop Launcher & SC Telemetrie App</h1>
 
 <p align="center">
   🌐 <strong>Deutsch</strong> · <a href="README.en.md">English</a>
