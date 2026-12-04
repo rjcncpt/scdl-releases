@@ -26,7 +26,7 @@ Ordered by what you see or use first in the launcher, not by technical importanc
 - [System info](#system-info)
 - [Overlay](#overlay)
 - [SC Telemetry](#sc-telemetry)
-- [Joysticks and bindings](#joysticks-and-bindings)
+- [Axes & curves and Key bindings](#axes--curves-and-key-bindings)
 - [Streamer mode](#streamer-mode)
 - [Hangar](#hangar)
 - [PC check](#pc-check)
@@ -63,7 +63,7 @@ Info column and tiles in the main window, the first thing you see after launch. 
 
 <img width="1254" height="776" alt="dashboard" src="https://github.com/user-attachments/assets/937d5245-1895-4924-9fd5-e37b0688fb21" />
 
-Further tiles: **Translation** (status per channel with traffic-light dot, game version and update button), **Location** (last place from the `Game.log`: start of a quantum route or opened inventory) and **Input devices** (connected joysticks and gamepads; with the "Bindings" module it also shows whether the joystick order is still correct).
+Further tiles: **Translation** (status per channel with traffic-light dot, game version and update button), **Location** (last place from the `Game.log`: start of a quantum route or opened inventory) and **Input devices** (connected joysticks and gamepads; with the "Key bindings" add-on it also shows whether the joystick order is still correct).
 
 ---
 
@@ -347,23 +347,23 @@ Reads the telemetry interface that Star Citizen itself provides on your PC and s
 
 ---
 
-## Joysticks and bindings
+## Axes & curves and Key bindings
 
 ### Axes, curves and error analysis (alpha)
 
-<img width="1254" height="776" alt="joysticks" src="https://github.com/user-attachments/assets/34839fee-525a-431f-8c56-a2a2f27a0756" />
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp"><img width="900" alt="Axes & curves" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp" /></a>
 
 Adjusts deadzone, sensitivity and response curves of joysticks and gamepads and shows modifier overviews from the `actionmaps.xml`. A backup is created before every write. If Star Citizen is running, the launcher warns you. An error analysis measures noise, drift and stuck keys and generates an anonymized report (copy for Discord or ZIP).
 
-**How to reach it:** Settings → enable the module switch "Joysticks" (off by default).
+**How to reach it:** Settings → "Add-Ons" → install "Axes & curves" (off by default).
 
-### Bindings (alpha)
+### Key bindings (alpha)
 
-<img width="1254" height="776" alt="bindings" src="https://github.com/user-attachments/assets/64e5cfe5-b3b9-4ba2-b327-043a4bc1d352" />
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp"><img width="900" alt="Key bindings" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp" /></a>
 
 A separate window for changing key bindings by pressing a key, including modifier combinations. It also shows input devices and the joystick order from the `Game.log`, and imports CIG's factory layouts as well.
 
-**How to reach it:** Settings → enable the module switch "Bindings" (off by default), then the title bar icon.
+**How to reach it:** Settings → "Add-Ons" → install "Key bindings" (off by default), then the title bar icon.
 
 ---
 
@@ -379,6 +379,8 @@ Blurs personal details: paths containing the Windows username, character name an
 
 ### Your RSI hangar inside the SCDL
 
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp"><img width="900" alt="Hangar" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp" /></a>
+
 Shows vehicles, pledges, paints, gear and individually bought components from your own hangar, with key figures, spending per year, purchase history and a detail card per entry (stats, shops, prices). Loadouts can be swapped per slot, and the component list can be saved as an HTML page. The data comes from the hangar CSV and fleet JSON of the Chrome extension "Star Citizen Hangar Extension"; the SCDL only reads it.
 
 **How to reach it:** Title bar icon "Hangar", load data via "More" → "Read data".
@@ -388,6 +390,8 @@ Shows vehicles, pledges, paints, gear and individually bought components from yo
 ## PC check
 
 ### Check hardware and recommend settings (beta)
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp"><img width="900" alt="PC check" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp" /></a>
 
 Rates hardware, Windows and the SC settings of a channel and gives recommendations. On request the launcher sets Vulkan, graphics quality, upscaling (DLSS or TSR) and the frame rate limit itself; everything else (power plan, page file, driver shader cache and more) is shown as a hint. Before applying, the SCDL creates a backup in Profile backup, and every change can be undone. Nothing is uploaded.
 
@@ -399,6 +403,8 @@ Rates hardware, Windows and the SC settings of a channel and gives recommendatio
 
 ### One search for everything
 
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp"><img width="900" alt="Search" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp" /></a>
+
 Finds launcher functions, settings, blueprints, ships, ship parts, gear and goods, and answers questions such as maintenance and server status. The calculator understands input like `3*32+24 scu` and converts SCU, cSCU and cubic metres. Answer cards link to external sites such as SPViewer, Erkul, UEX Corp and SC-Wiki. The view switches between a full page and a popover.
 
 **How to reach it:** Magnifier in the title bar or Ctrl + S.
@@ -408,6 +414,8 @@ Finds launcher functions, settings, blueprints, ships, ship parts, gear and good
 ## Add-ons
 
 ### Install extra features on demand
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp"><img width="900" alt="Add-ons" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp" /></a>
 
 Larger extra modules are add-ons: Startup programs, Axes & curves, Key bindings, Overlay and SC Telemetry. They are off by default, can be chosen during setup or installed later, removed and updated. All other modules (for example playtime statistics, Cache Cleaner, System info, Hangar) are built into the SCDL and can be switched off individually.
 

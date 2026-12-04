@@ -26,7 +26,7 @@ Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt, nicht nach 
 - [Systeminfo](#systeminfo)
 - [Overlay](#overlay)
 - [SC Telemetrie](#sc-telemetrie)
-- [Joysticks und Bindings](#joysticks-und-bindings)
+- [Achsen & Kurven und Tastenbelegung](#achsen--kurven-und-tastenbelegung)
 - [Streamer-Modus](#streamer-modus)
 - [Hangar](#hangar)
 - [PC-Check](#pc-check)
@@ -63,7 +63,7 @@ Info-Spalte und Kacheln im Hauptfenster, das Erste, was man nach dem Start sieht
 
 <img width="1254" height="776" alt="dashboard" src="https://github.com/user-attachments/assets/937d5245-1895-4924-9fd5-e37b0688fb21" />
 
-Weitere Kacheln: **Übersetzung** (Status je Kanal mit Ampelpunkt, Spielversion und Update-Knopf), **Standort** (letzter Ort aus der `Game.log`: Start einer Quantenroute oder geöffnetes Inventar) und **Eingabegeräte** (angeschlossene Joysticks und Gamepads, mit Modul „Bindings“ auch, ob die Joystick-Reihenfolge noch stimmt).
+Weitere Kacheln: **Übersetzung** (Status je Kanal mit Ampelpunkt, Spielversion und Update-Knopf), **Standort** (letzter Ort aus der `Game.log`: Start einer Quantenroute oder geöffnetes Inventar) und **Eingabegeräte** (angeschlossene Joysticks und Gamepads, mit Add-on „Tastenbelegung“ auch, ob die Joystick-Reihenfolge noch stimmt).
 
 ---
 
@@ -347,23 +347,23 @@ Liest die Telemetrie-Schnittstelle, die Star Citizen selbst auf deinem PC bereit
 
 ---
 
-## Joysticks und Bindings
+## Achsen & Kurven und Tastenbelegung
 
 ### Achsen, Kurven und Fehleranalyse (Alpha)
 
-<img width="1254" height="776" alt="joysticks" src="https://github.com/user-attachments/assets/34839fee-525a-431f-8c56-a2a2f27a0756" />
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp"><img width="900" alt="Achsen & Kurven" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp" /></a>
 
 Stellt Totzone, Empfindlichkeit und Antwortkurven von Joysticks und Gamepads ein und zeigt Modifier-Übersichten aus der `actionmaps.xml`. Vor jedem Schreiben entsteht eine Sicherung. Läuft Star Citizen, warnt der Launcher. Eine Fehleranalyse misst Rauschen, Drift und hängende Tasten und erzeugt einen anonymisierten Bericht (Kopie für Discord oder ZIP).
 
-**Wie erreichen:** Einstellungen → Modul-Schalter „Joysticks" aktivieren (standardmäßig aus).
+**Wie erreichen:** Einstellungen → „Add-Ons“ → „Achsen & Kurven“ installieren (standardmäßig aus).
 
-### Bindings (Alpha)
+### Tastenbelegung (Alpha)
 
-<img width="1254" height="776" alt="bindings" src="https://github.com/user-attachments/assets/64e5cfe5-b3b9-4ba2-b327-043a4bc1d352" />
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp"><img width="900" alt="Tastenbelegung" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp" /></a>
 
 Eigenes Fenster zum Ändern der Tastenbelegung per Tastendruck, inklusive Modifier-Kombinationen. Zeigt außerdem Eingabegeräte und die Joystick-Reihenfolge aus der `Game.log` und importiert auch CIGs Werkslayouts.
 
-**Wie erreichen:** Einstellungen → Modul-Schalter „Bindings" aktivieren (standardmäßig aus), danach Titelleisten-Symbol.
+**Wie erreichen:** Einstellungen → „Add-Ons“ → „Tastenbelegung“ installieren (standardmäßig aus), danach Titelleisten-Symbol.
 
 ---
 
@@ -379,6 +379,8 @@ Verwischt persönliche Angaben: Pfade mit dem Windows-Namen, Charaktername und S
 
 ### Eigener RSI-Hangar im SCDL
 
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp"><img width="900" alt="Hangar" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp" /></a>
+
 Zeigt Vehikel, Pledges, Lackierungen, Ausrüstung und einzeln gekaufte Komponenten aus dem eigenen Hangar, mit Kennzahlen, Ausgaben je Jahr, Kaufverlauf und Steckbrief je Eintrag (Werte, Shops, Preise). Ausstattung lässt sich je Steckplatz tauschen, die Komponentenliste als HTML-Seite speichern. Die Daten kommen aus der Hangar-CSV und dem Flotten-JSON der Chrome-Erweiterung „Star Citizen Hangar Extension“, der SCDL liest sie nur.
 
 **Wie erreichen:** Titelleisten-Symbol „Hangar“, Daten über „Mehr“ → „Daten einlesen“.
@@ -388,6 +390,8 @@ Zeigt Vehikel, Pledges, Lackierungen, Ausrüstung und einzeln gekaufte Komponent
 ## PC-Check
 
 ### Hardware prüfen und Einstellungen empfehlen (Beta)
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp"><img width="900" alt="PC-Check" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp" /></a>
 
 Bewertet Hardware, Windows und die SC-Einstellungen eines Kanals und gibt Empfehlungen. Der Launcher kann Vulkan, Grafikqualität, Upscaling (DLSS oder TSR) und Bildratengrenze auf Wunsch selbst setzen, alles andere (Energieplan, Auslagerungsdatei, Treiber-Shader-Cache u. a.) kommt als Hinweis. Vor dem Übernehmen legt der SCDL eine Sicherung im Profil-Backup an, jede Änderung lässt sich rückgängig machen. Es wird nichts hochgeladen.
 
@@ -399,6 +403,8 @@ Bewertet Hardware, Windows und die SC-Einstellungen eines Kanals und gibt Empfeh
 
 ### Eine Suche für alles
 
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp"><img width="900" alt="Suche" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp" /></a>
+
 Findet Launcher-Funktionen, Einstellungen, Baupläne, Schiffe, Schiffsteile, Ausrüstung und Waren und beantwortet Fragen, etwa zu Wartung und Serverstatus. Der Rechner versteht Eingaben wie `3*32+24 scu` und rechnet SCU, cSCU und Kubikmeter um. Antwortkarten verlinken auf externe Seiten wie SPViewer, Erkul, UEX Corp und SC-Wiki. Die Ansicht wechselt zwischen eigener Seite und Popover.
 
 **Wie erreichen:** Lupe in der Titelleiste oder Strg + S.
@@ -408,6 +414,8 @@ Findet Launcher-Funktionen, Einstellungen, Baupläne, Schiffe, Schiffsteile, Aus
 ## Add-ons
 
 ### Zusätzliche Funktionen nachinstallieren
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp"><img width="900" alt="Add-ons" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp" /></a>
 
 Größere Zusatzmodule sind Add-ons: Startprogramme, Achsen & Kurven, Tastenbelegung, Overlay und SC Telemetrie. Sie sind standardmäßig aus, lassen sich im Setup wählen oder später nachinstallieren, entfernen und auf einen neuen Stand bringen. Alle übrigen Module (z. B. Spielstatistik, Cache Cleaner, Systeminfo, Hangar) sind im SCDL enthalten und einzeln abschaltbar.
 
