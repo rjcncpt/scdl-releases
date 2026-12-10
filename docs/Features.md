@@ -381,7 +381,24 @@ Verwischt persönliche Angaben: Pfade mit dem Windows-Namen, Charaktername und S
 
 <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp"><img width="900" alt="Hangar" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp" /></a>
 
-Zeigt Vehikel, Pledges, Lackierungen, Ausrüstung und einzeln gekaufte Komponenten aus dem eigenen Hangar, mit Kennzahlen, Ausgaben je Jahr, Kaufverlauf und Steckbrief je Eintrag (Werte, Shops, Preise). Ausstattung lässt sich je Steckplatz tauschen, die Komponentenliste als HTML-Seite speichern. Die Daten kommen aus der Hangar-CSV und dem Flotten-JSON der Chrome-Erweiterung „Star Citizen Hangar Extension“, der SCDL liest sie nur.
+Zeigt Vehikel, Pledges, Lackierungen, Ausrüstung und einzeln gekaufte Komponenten aus dem eigenen Hangar, mit Kennzahlen, Ausgaben je Jahr, Kaufverlauf und Steckbrief je Eintrag (Werte, Shops, Preise). Ausstattung lässt sich je Steckplatz tauschen, die Komponentenliste als HTML-Seite speichern.
+
+Die Daten kommen aus der Browser-Erweiterung **Star Citizen Hangar Extension** von **AlyxOne** ([Chrome](https://chromewebstore.google.com/detail/star-citizen-hangar-exten/jeoidbfcbdplammndhpflojejmpkjcfm), [Edge](https://microsoftedge.microsoft.com/addons/detail/agahppbhmogalnjlaolmjbbemlcjbioe), [Firefox](https://addons.mozilla.org/firefox/addon/star-citizen-hangar-extension/)). Der SCDL ruft RSI nicht selbst ab, er liest nur die exportierten Dateien; alles bleibt auf deinem PC.
+
+**So kommt dein Hangar in den SCDL:**
+
+1. Die Erweiterung im Browser installieren.
+2. Auf robertsspaceindustries.com anmelden und „My Hangar“ öffnen.
+3. In der Erweiterung beides exportieren: den Hangar als CSV und die Flotte als JSON.
+4. Im SCDL den Hangar öffnen, „Mehr“ → „Daten einlesen“.
+5. „Daten holen“ klicken: Der SCDL nimmt die neuesten Exporte aus deinem Downloads-Ordner. Liegen die Dateien woanders, über „Datei wählen“ einlesen.
+
+| Datei | Inhalt |
+|---|---|
+| Hangar (CSV) | Alle Pledges mit Inhalt, Kaufdatum, Preis, Schmelz- und Geschenk-Status |
+| Flotte (JSON) | Vehikel mit Hersteller, Rolle, Status und Versicherung |
+
+Ein neuer Import ersetzt den bisherigen Stand der jeweiligen Datei, es entsteht nichts doppelt. Schiffe, die du im Spiel gekauft hast, stehen nicht im Export und fehlen deshalb. Alternativ lässt sich der Hangar-Export von Fleetyards einlesen (nur Vehikel, ohne Pledges, Preise und Versicherung).
 
 **Wie erreichen:** Titelleisten-Symbol „Hangar“, Daten über „Mehr“ → „Daten einlesen“.
 

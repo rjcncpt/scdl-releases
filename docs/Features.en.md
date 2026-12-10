@@ -381,9 +381,26 @@ Blurs personal details: paths containing the Windows username, character name an
 
 <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp"><img width="900" alt="Hangar" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp" /></a>
 
-Shows vehicles, pledges, paints, gear and individually bought components from your own hangar, with key figures, spending per year, purchase history and a detail card per entry (stats, shops, prices). Loadouts can be swapped per slot, and the component list can be saved as an HTML page. The data comes from the hangar CSV and fleet JSON of the Chrome extension "Star Citizen Hangar Extension"; the SCDL only reads it.
+Shows vehicles, pledges, paints, gear and individually bought components from your own hangar, with key figures, spending per year, purchase history and a detail card per entry (stats, shops, prices). Loadouts can be swapped per slot, and the component list can be saved as an HTML page.
 
-**How to reach it:** Title bar icon "Hangar", load data via "More" → "Read data".
+The data comes from the browser extension **Star Citizen Hangar Extension** by **AlyxOne** ([Chrome](https://chromewebstore.google.com/detail/star-citizen-hangar-exten/jeoidbfcbdplammndhpflojejmpkjcfm), [Edge](https://microsoftedge.microsoft.com/addons/detail/agahppbhmogalnjlaolmjbbemlcjbioe), [Firefox](https://addons.mozilla.org/firefox/addon/star-citizen-hangar-extension/)). The SCDL does not contact RSI itself, it only reads the exported files; everything stays on your PC.
+
+**How to get your hangar into the SCDL:**
+
+1. Install the extension in your browser.
+2. Sign in on robertsspaceindustries.com and open "My Hangar".
+3. Export both in the extension: the hangar as CSV and the fleet as JSON.
+4. In the SCDL open Hangar, "More" → "Import data".
+5. Click "Fetch data": the SCDL takes the latest exports from your Downloads folder. If the files are elsewhere, use "Choose file".
+
+| File | Content |
+|---|---|
+| Hangar (CSV) | All pledges with contents, purchase date, price, melt and gift status |
+| Fleet (JSON) | Vehicles with manufacturer, role, status and insurance |
+
+A new import replaces the previous data of that file, nothing is duplicated. Ships you bought in game are not part of the export and are therefore missing. Alternatively you can import the hangar export of Fleetyards (vehicles only, without pledges, prices and insurance).
+
+**How to reach it:** Title bar icon "Hangar", load data via "More" → "Import data".
 
 ---
 

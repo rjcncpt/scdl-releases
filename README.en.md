@@ -122,6 +122,7 @@ The SCDL does not translate anything itself. It only downloads and installs what
 | Portuguese translation | [yucatan/StarCitizen-PT-BR](https://github.com/yucatan/StarCitizen-PT-BR) |
 | Japanese translation | [stdblue/StarCitizenJapaneseResources](https://github.com/stdblue/StarCitizenJapaneseResources) |
 | Blueprint data | [scmdb.net](https://scmdb.net/?page=fab) |
+| Hangar data (export) | [Star Citizen Hangar Extension](https://chromewebstore.google.com/detail/star-citizen-hangar-exten/jeoidbfcbdplammndhpflojejmpkjcfm) by **AlyxOne** (MIT License) |
 
 ## Disclaimer
 
