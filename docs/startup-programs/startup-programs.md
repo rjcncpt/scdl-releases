@@ -30,7 +30,7 @@ This guide shows how to add entries, which files run, how to write your own scri
 ## Requirements
 
 - Windows 10 or 11 with SCDL
-- The **Startup programs** add-on: Settings → “Add-ons” tab → install, switch on, save. The “Startup programs” tab appears afterwards.
+- The **Startup programs** add-on: Settings → “Modules / Add-ons” → install, switch on, save. The “Startup programs” tab appears afterwards.
 - For script settings (see [below](#describe-settings-in-the-script)): add-on version 1.1.0 or newer
 - For Python scripts: an installed Python (`python.exe` or `py.exe` on `PATH`). The Microsoft Store placeholder does not count.
 

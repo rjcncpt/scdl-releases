@@ -1,15 +1,53 @@
 # Features
 
-Vollständige Übersicht aller Funktionen des SC Deutsch Launcher (SCDL), mit Erklärung und Fundstelle in der Oberfläche. Screenshots sind Platzhalter und werden vor Veröffentlichung durch echte Aufnahmen ersetzt.
+Vollständige Übersicht aller Funktionen des SC Desktop Launcher (SCDL), mit Erklärung und Fundstelle in der Oberfläche. Stand: Dezember 2026.
 
 Zurück zu: [README](../README.md)
 
 🌐 **Deutsch** · [English](Features.en.md)
 
-Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt, nicht nach technischer Wichtigkeit. Alle Module sind gleich gewichtet.
+Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt, nicht nach technischer Wichtigkeit.
+
+## Einteilung
+
+Der SCDL besteht aus drei Schichten:
+
+- **Kern:** immer dabei, nicht abschaltbar.
+- **Module:** im Setup enthalten, in den Einstellungen unter „Module / Add-Ons“ einzeln abschaltbar.
+- **Add-ons:** nicht im Setup, im Setup wählbar oder später nachinstallierbar. Standardmäßig aus.
+
+| Funktion | Schicht | Standard | Status |
+|---|---|---|---|
+| Installationen und Kanäle, Übersetzung je Kanal | Kern | an | |
+| Schutz der `global.ini`, Hintergrund-Updates, Launcher-Selbstupdate | Kern | an | |
+| Ampelstatus, Tray-Icon | Kern | an | |
+| Erststart-Assistent, Einstellungen, Themes, Oberflächensprachen | Kern | an | |
+| Statistiken (Patches, Wartungen, Störungen) | Kern | an | |
+| SC-Einstellungen | Kern | an | |
+| Problembehandlung, Fehler melden | Kern | an | |
+| Streamer-Modus | Kern | aus | |
+| Fernsteuerung (`--do=`), Kommandozeile | Kern | an | |
+| Sprachübersetzung | Modul | an | |
+| INI-Injections: Baupläne, Strings, Item-Werte | Modul | an | |
+| Dashboard | Modul | an | |
+| Spielstatistik | Modul | an | |
+| Profil-Backup | Modul | an | |
+| Cache Cleaner | Modul | an | |
+| Systeminfo | Modul | an | |
+| Hangar | Modul | an | |
+| PC-Check | Modul | an | Beta |
+| Suche | Modul | an | |
+| Kanal-Schnellschalter | Modul | aus | experimentell |
+| Startprogramme | Add-on | aus | |
+| Achsen & Kurven | Add-on | aus | Alpha |
+| Tastenbelegung (mit Tastaturkarte) | Add-on | aus | Alpha |
+| Overlay | Add-on | aus | Beta |
+| SC-Telemetrie | Add-on | aus | Beta |
+| App SC Telemetry (eigenständig) | eigene App | | Beta |
 
 ## Inhalt
 
+- [Einteilung](#einteilung)
 - [Ersteinrichtung](#ersteinrichtung)
 - [Dashboard](#dashboard)
 - [Übersetzung](#übersetzung)
@@ -18,14 +56,15 @@ Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt, nicht nach 
 - [Strings und Item-Werte](#strings-und-item-werte)
 - [Hintergrund-Updates](#hintergrund-updates)
 - [Profil-Backup](#profil-backup)
-- [Spielzeit-Statistik](#spielzeit-statistik)
+- [Spielstatistik](#spielstatistik)
+- [Statistiken](#statistiken)
 - [Problembehandlung](#problembehandlung)
 - [SC-Einstellungen](#sc-einstellungen)
 - [Startprogramme](#startprogramme)
 - [Cache Cleaner](#cache-cleaner)
 - [Systeminfo](#systeminfo)
 - [Overlay](#overlay)
-- [SC Telemetrie](#sc-telemetrie)
+- [SC-Telemetrie](#sc-telemetrie)
 - [Achsen & Kurven und Tastenbelegung](#achsen--kurven-und-tastenbelegung)
 - [Streamer-Modus](#streamer-modus)
 - [Hangar](#hangar)
@@ -35,6 +74,7 @@ Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt, nicht nach 
 - [Barrierefreiheit](#barrierefreiheit)
 - [Was ist neu](#was-ist-neu)
 - [Oberfläche und Fenster](#oberfläche-und-fenster)
+- [Fernsteuerung](#fernsteuerung)
 - [Kommandozeile und Diagnose](#kommandozeile-und-diagnose)
 
 ---
@@ -43,7 +83,7 @@ Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt, nicht nach 
 
 ### Erststart-Wizard
 
-Beim allerersten Start führt ein Assistent Schritt für Schritt durch die Einrichtung: Installationspfad finden oder von Hand angeben, Kanal auswählen, Übersetzungsvariante wählen. Kein technisches Vorwissen nötig.
+Beim allerersten Start führt ein Assistent Schritt für Schritt durch die Einrichtung: Oberflächensprache, Weg (Express mit Vorschlägen oder jeder Schritt einzeln), Installationspfade, Übersetzung je Kanal, Module, Add-ons, Baupläne und Optionen. Kein technisches Vorwissen nötig.
 
 **Wie erreichen:** Startet automatisch beim ersten Programmstart. Danach über „Einstellungen zurücksetzen" erneut auslösbar.
 
@@ -57,7 +97,7 @@ Beim allerersten Start führt ein Assistent Schritt für Schritt durch die Einri
 
 Info-Spalte und Kacheln im Hauptfenster, das Erste, was man nach dem Start sieht. Zeigt auf einen Blick die wichtigsten Kennzahlen: Kanal-Status, letzte Backups, Spielzeit, Bauplan-Fortschritt und weitere frei wählbare Kacheln.
 
-**Wie erreichen:** Hauptfenster → Reiter „Dashboard". Welche Kacheln erscheinen und in welcher Reihenfolge, legt „Dashboard einrichten" per Drag-and-drop fest.
+**Wie erreichen:** Hauptfenster → Reiter „Dashboard“. Welche Kacheln erscheinen und in welcher Reihenfolge, legt „Dashboard einrichten“ per Drag-and-drop fest (Widgets, Info-Spalte, Kanäle, Einstellungen).
 
 <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/18a14b93-0f47-4436-8044-cc4c7e812715" />
 
@@ -85,7 +125,7 @@ Wer eine ungewöhnliche Installation hat (z. B. auf einem Zweitlaufwerk oder üb
 
 ### Sprachvarianten
 
-Jeder Kanal hat zwei frei benennbare Sprachknöpfe. Dahinter steht entweder eine Übersetzung aus dem Katalog (Deutsch, Deutsch+, Schwiizerdütsch, Français, Italiano, Português, 日本語, Englisch direkt aus der `Data.p4k`) oder eine selbst eingetragene Quell-URL. Bereits installierte Sprachdateien hält der Launcher per Versionsabgleich (ETag) automatisch aktuell.
+Pro Kanal ist eine Übersetzungsquelle aktiv. Dahinter steht entweder eine Übersetzung aus dem Katalog (Deutsch, Deutsch+, Schwiizerdütsch, Français, Italiano, Português, 日本語, Українська, Englisch direkt aus der `Data.p4k`) oder eine selbst eingetragene https-Adresse oder Datei. Fremde Quellen sind mit Anbieter und Haftungshinweis gekennzeichnet. Installierte Sprachdateien hält der Launcher per Versionsabgleich (ETag) automatisch aktuell.
 
 **Wie erreichen:** Einstellungen → Reiter „Sprachen" → Quelle je Kanal wählen, oder im Hauptfenster über „Sprache wählen" aus dem Katalog übernehmen.
 
@@ -101,7 +141,7 @@ Setzt die Übersetzung eines Kanals zurück und installiert sie neu. Hilfreich, 
 
 ### Mehrkanal-Verwaltung
 
-LIVE, HOTFIX, PTU und TECH-PREVIEW werden getrennt behandelt: eigener Pfad, eigene Sprachquelle, eigener Ampelstatus, eigenes Backup. HOTFIX teilt sich die Sprachquelle mit LIVE. PTU und TECH-PREVIEW starten ohne eigene Quelle (Englisch aus der `Data.p4k`), eine eigene lässt sich eintragen.
+LIVE, HOTFIX, PTU und TECH-PREVIEW werden getrennt behandelt: eigener Pfad, eigene Sprachquelle, eigener Ampelstatus, eigenes Backup. HOTFIX teilt sich die Sprachquelle mit LIVE. PTU und TECH-PREVIEW nutzen eine Mischdatei: die deutsche LIVE-Übersetzung, fehlende Zeilen kommen englisch aus der `Data.p4k` des Kanals. Baupläne gibt es für LIVE und HOTFIX.
 
 **Wie erreichen:** Kanal-Kacheln im Hauptfenster, ein Reiter je Kanal.
 
@@ -115,7 +155,7 @@ Grün, Gelb, Rot oder Grau zeigt je Kanal getrennt auf einen Blick, ob eine Übe
 
 Ein Power-Schalter direkt am Kanal-Header, um eine Übersetzung schnell an- oder abzuschalten, ohne die Einstellungen zu öffnen.
 
-**Wie erreichen:** Einstellungen → Modul-Schalter „Kanal-Schnellschalter" aktivieren (standardmäßig aus), danach Schalter am Kanal-Header.
+**Wie erreichen:** Einstellungen → „Module / Add-Ons“ → „SC-Installationen de-/aktivieren“ einschalten (standardmäßig aus), danach Schalter am Kanal-Header. Mit eingeschaltetem Dashboard übernimmt dessen Rubrik „Kanäle“ diese Aufgabe.
 
 <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-installationen-schalter.webp"><img width="900" alt="Kanal-Schnellschalter" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-installationen-schalter.webp" /></a>
 
@@ -125,7 +165,7 @@ Ein Power-Schalter direkt am Kanal-Header, um eine Übersetzung schnell an- oder
 
 ### Bauplan-Patching in Missionstexte
 
-Neue Fahrzeuge und Waffen bringen oft Baupläne mit, deren Vorlagen-Texte noch nicht übersetzt sind. Der SCDL baut Bauplan- und Missionsdetails automatisch in die `global.ini` ein. Die Daten stammen von scmdb.net und werden automatisch aktualisiert.
+Neue Fahrzeuge und Waffen bringen oft Baupläne mit, deren Vorlagen-Texte noch nicht übersetzt sind. Der SCDL baut Bauplan- und Missionsdetails automatisch in die `global.ini` ein. Die Daten stammen von scmdb.net und werden automatisch aktualisiert. Das Fenster heißt „INI-Injections“ und hat die Reiter „Baupläne importieren“, „Baupläne scannen“, „Erspielte Baupläne“, „Missionsdetails“, „Item-Werte“ und „Strings“. Eine Liste aller Baupläne zeigt zu jedem die passenden Missionen. Baupläne, die es im Spiel nicht mehr gibt, bleiben sichtbar (rot) und zählen nicht mit.
 
 **Wie erreichen:** Läuft automatisch nach jedem Übersetzungs-Update. Manuell anstoßbar über Hauptfenster → „Baupläne" → „Neu einbauen".
 
@@ -159,13 +199,13 @@ Die Erledigt-Liste lässt sich exportieren, importieren oder zurücksetzen, ohne
 
 Ergänzt StarStrings-Texte für Waffen, Schilde und weitere Komponenten um die deutsche Übersetzung, aufgeteilt in vier Kategorien.
 
-**Wie erreichen:** Läuft automatisch mit dem Übersetzungs-Update. Einstellung unter Einstellungen → „Baupläne & Strings".
+**Wie erreichen:** Läuft automatisch mit dem Übersetzungs-Update. Einstellung im Fenster „INI-Injections“ → Reiter „Strings“.
 
 ### Item-Werte in Beschreibungen
 
 Trägt echte Zahlenwerte (Schaden, Reichweite usw.) aus den Item-Stats-Daten in die deutschen Item-Beschreibungen ein, statt Platzhaltertexte stehen zu lassen.
 
-**Wie erreichen:** Automatisch aktiv, abschaltbar über Einstellungen → Modul-Schalter „Item-Werte".
+**Wie erreichen:** Automatisch aktiv, abschaltbar im Fenster „INI-Injections“ → Reiter „Item-Werte“.
 
 <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/4bd4abea-1b35-4aa5-a208-21e0bbe3f8a0" />
 
@@ -175,9 +215,9 @@ Trägt echte Zahlenwerte (Schaden, Reichweite usw.) aus den Item-Stats-Daten in 
 
 ### Automatischer Update-Takt
 
-Prüft in einem festen Takt im Hintergrund, ob eine neue Übersetzung oder neue Baupläne vorliegen, und installiert sie leise, ohne das laufende Spiel zu unterbrechen.
+Prüft in einem festen Takt im Hintergrund, ob eine neue Übersetzung oder neue Baupläne vorliegen, und installiert sie leise, ohne das laufende Spiel zu unterbrechen. Die Kataloge (Baupläne, Schiffe, Preise, Signaturen) kommen im selben Takt, nie in einem eigenen.
 
-**Wie erreichen:** Läuft automatisch, keine Interaktion nötig. Takt einsehbar in den Einstellungen.
+**Wie erreichen:** Läuft automatisch, keine Interaktion nötig. Takt und Umfang stellst du unter Einstellungen → „Programm-Optionen“ ein („Im Hintergrund nachsehen“, „Nach jedem Spielende“).
 
 ### Rückzug bei Serverausfall
 
@@ -195,7 +235,7 @@ Erkennt automatisch, wenn Star Citizen beendet wurde, und holt dann liegen gebli
 
 Der Launcher aktualisiert sich selbst über GitHub Releases, inklusive Prüfsummen-Abgleich vor der Installation.
 
-**Wie erreichen:** Automatisch beim Start, mit Hinweis vor der Installation.
+**Wie erreichen:** Automatisch beim Start. Unter Einstellungen → „Programm-Optionen“ → „SCDL-Updates“ wählst du, ob der SCDL fragt oder still installiert. Scheiterte eine Version schon einmal, fragt er immer.
 
 ---
 
@@ -203,7 +243,7 @@ Der Launcher aktualisiert sich selbst über GitHub Releases, inklusive Prüfsumm
 
 ### ZIP-Sicherung der Nutzerdaten
 
-Sichert Tastenbelegungen und weitere Nutzerdaten je Kanal als ZIP-Archiv, mit automatischer Rotation älterer Stände.
+Sichert je Kanal als ZIP-Archiv, was du ankreuzt: Tastenbelegung und Profile, Spieleinstellungen (Grafik, Audio), `GraphicsSettings.json`, `user.cfg` und Charakter-Vorlagen. Dazu SCDL-Daten: Einstellungen, Dashboard, erspielte Baupläne, Spielstatistiken, Hangar, Sprachliste und Startprogramme. Ältere Stände rotieren automatisch. Der PC-Check nutzt das Profil-Backup als Sicherung vor jeder Änderung.
 
 **Wie erreichen:** Hauptfenster → Reiter „Profil-Backup" → geführter Ablauf: Profil wählen → Auswahl, was gesichert wird → Sicherung erstellen.
 
@@ -211,7 +251,7 @@ Sichert Tastenbelegungen und weitere Nutzerdaten je Kanal als ZIP-Archiv, mit au
 
 ### Wiederherstellung
 
-Spielt eine vorhandene Sicherung zurück, ohne danach dazugekommene Dateien zu verlieren oder die Sicherung selbst zu überschreiben.
+Spielt eine vorhandene Sicherung zurück, ohne danach dazugekommene Dateien zu verlieren oder die Sicherung selbst zu überschreiben. Vor jeder Wiederherstellung legt der SCDL einen Sicherheitsstand an. Ohne ihn wird nichts zurückgespielt.
 
 **Wie erreichen:** Reiter „Profil-Backup" → Sicherung auswählen → „Wiederherstellen".
 
@@ -223,17 +263,27 @@ Wurde eine Sicherung importiert, legt der Launcher enthaltene Skripte nicht an i
 
 ### Auswertung aus der Game.log
 
-Liest die Logdateien aus und zeigt Spielzeit je Sitzung, erspielte Baupläne und weitere Kennzahlen, ohne dass Star Citizen selbst dafür laufen muss. Die Missionsstatistik zeigt Missionsart, Party und gescheiterte Ziele.
+Liest die Logdateien aus und zeigt Spielzeit je Sitzung, erspielte Baupläne und weitere Kennzahlen, ohne dass Star Citizen selbst dafür laufen muss. Den Scan startest du selbst, auf Wunsch wertet der SCDL neue Logs automatisch aus. Reiter: Auswertung, Statistik, Log-Auswertung, Kontobewegungen, Schiffe und Ausrüstung, Missionen (Art, Party, gescheiterte Ziele), Zonen und Gebiete, Quantenreisen, Verletzungen und Stabilität. Kontostand und Kontobewegungen brauchen das Add-on SC-Telemetrie.
 
-**Wie erreichen:** Hauptfenster → Reiter „Spielzeit".
+**Wie erreichen:** Titelleisten-Symbol „Spielstatistik“ (oder Seitennavigation).
 
 ### Export der Statistik
 
 Die gesammelten Daten lassen sich exportieren, etwa für eigene Auswertungen.
 
-**Wie erreichen:** Reiter „Spielzeit" → „Exportieren".
+**Wie erreichen:** Fenster „Spielstatistik“ → „Exportieren“.
 
 <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/65211b5c-ebc5-44a0-9dd2-9125c35011b2" />
+
+---
+
+## Statistiken
+
+### Patches, Wartungen und Störungen
+
+Der Reiter „Statistiken“ der Einstellungen zeigt, wann es SC-Patches, Wartungen und Störungen gab, wann die Übersetzung nachzog und wann SCDL-Updates erschienen. Dazu kommen lokale Zähler (Nutzung, Meilensteine). Die Daten stammen aus der RSI-Statusseite und dem INI-Repo und kommen mit dem Katalog-Abgleich, ohne eigene Abfrage. Die „Stabilität“ in der Spielstatistik nutzt dieselben Daten.
+
+**Wie erreichen:** Einstellungen → Reiter „Statistiken“.
 
 ---
 
@@ -259,15 +309,22 @@ Bündelt relevante Logs und Diagnosedaten in einer ZIP-Datei für den Support, o
 
 **Wie erreichen:** Reiter „Problembehandlung" → „Fehlerbericht erstellen".
 
+
+### Fehler melden
+
+Öffnet ein vorausgefülltes GitHub-Issue oder den Discord. Pfade, Windows-Name und Aktivitätsprotokoll werden vorher unkenntlich gemacht. Abschicken tust du selbst.
+
+**Wie erreichen:** Problembehandlung → „Auf GitHub melden“ oder „Discord“.
+
 ---
 
 ## SC-Einstellungen
 
 ### Grafik- und Anzeigeeinstellungen
 
-Zeigt und ändert ausgewählte Star-Citizen-Einstellungen (Anzeige, Upscaling) direkt aus dem Launcher, je Kanal getrennt, ohne das Spiel starten zu müssen.
+Zeigt und ändert ausgewählte Star-Citizen-Einstellungen (Anzeige, Upscaling, Grafik) direkt aus dem Launcher, je Kanal getrennt, ohne das Spiel starten zu müssen. Gelesen und geschrieben werden `GraphicsSettings.json`, `attributes.xml` und `user.cfg`, aber nur Felder aus einer festen Liste, und jeder Wert wird vor dem Schreiben geprüft. Steht ein Wert auf dem Standard, entfernt Star Citizen den Eintrag selbst.
 
-**Wie erreichen:** Hauptfenster → Reiter „SC-Einstellungen".
+**Wie erreichen:** Einstellungen → Reiter „SC-Einstellungen“.
 
 <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/10978bee-465a-4e22-b7ca-425fbe5066a7" />
 
@@ -283,9 +340,9 @@ Bearbeitet die `user.cfg` der Installation komfortabel über die Oberfläche.
 
 ### Eigene Programme mitstarten
 
-Startet festgelegte Programme oder Skripte automatisch beim RSI-Launcher- oder Star-Citizen-Start, etwa Voice-Tools oder Overlays (`.exe` als Ziel eines Skripts ausgeschlossen, Opt-in erforderlich). Fenstermodus und Wartezeit lassen sich je Eintrag festlegen.
+Das Add-on „Startprogramme“ startet festgelegte Programme oder Skripte automatisch beim RSI-Launcher- oder Star-Citizen-Start, etwa Voice-Tools oder Overlays (`.exe`, `.bat`, `.cmd`, `.ps1`, `.py`). Fenstermodus und Wartezeit lassen sich je Eintrag festlegen, ein Probelauf startet einen Eintrag sofort. Skripte können ihre Einstellungen im Dateikopf beschreiben, der SCDL zeigt dafür Eingaben und übergibt die Werte beim Start. Aus per Vorgabe, Opt-in erforderlich. Anleitung: [startup-programs/startprogramme.md](startup-programs/startprogramme.md).
 
-**Wie erreichen:** Einstellungen → Modul-Schalter „Startprogramme" aktivieren (standardmäßig aus), danach Reiter „Startprogramme" → Eintrag hinzufügen.
+**Wie erreichen:** Einstellungen → „Module / Add-Ons“ → Add-on „Startprogramme“ installieren und einschalten, danach Reiter „Startprogramme“ → Eintrag hinzufügen.
 
 <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/97ec9a79-0d30-45ae-adfd-62ca32977bba" />
 
@@ -295,7 +352,7 @@ Startet festgelegte Programme oder Skripte automatisch beim RSI-Launcher- oder S
 
 ### Shader-Cache leeren
 
-Löscht den Shader-Cache von Star Citizen mit einem Klick. Hilft bei Grafikfehlern nach Updates.
+Löscht veraltete oder alle Shader-Caches von Star Citizen mit einem Klick, auf Wunsch auch die Caches von NVIDIA, AMD und DirectX. Hilft bei Grafikfehlern nach Updates.
 
 **Wie erreichen:** Cache-Cleaner-Knopf in der Titelleiste, Dashboard-Kachel „Cache" oder Tray → „Cache bereinigen". Öffnet ein Modal im Hauptfenster.
 
@@ -307,7 +364,7 @@ Löscht den Shader-Cache von Star Citizen mit einem Klick. Hilft bei Grafikfehle
 
 ### Systemdaten auf einen Blick
 
-Zeigt relevante Systeminformationen (Hardware, Treiber, Pfade) übersichtlich an, hilfreich für Fehlerberichte.
+Zeigt relevante Systeminformationen (Hardware, Treiber, Pfade, Leistungswerte aus der `Game.log`) übersichtlich an, hilfreich für Fehlerberichte. Als Bericht exportierbar. Von hier aus startet auch der PC-Check („Für Star Citizen optimieren“).
 
 **Wie erreichen:** Titelleiste → Symbol „Systeminfo" (oder Klick auf die Grafik- bzw. Leistungskachel im Dashboard).
 
@@ -321,19 +378,21 @@ Zeigt relevante Systeminformationen (Hardware, Treiber, Pfade) übersichtlich an
 
 <img width="807" height="413" alt="overlay" src="https://github.com/user-attachments/assets/efb22b50-26ec-4ded-ab3e-2d2c569168c0" />
 
-Kleine Leiste, immer im Vordergrund: Ort, Schiff, Fortbewegung, Mission mit Anzahl aktiver Missionen, aUEC und Einnahmen, Server (nur bei laufendem Star Citizen), Spielzeit und die letzten Ereignisse live aus der `Game.log`. Der Scan-Modus liest die Signatur (RS-Wert) per Tastenkürzel oder Controller-Button und zeigt, was dahinter steckt, etwa Gestein samt Anzahl. Position, Deckkraft und angezeigte Werte sind einstellbar, die Reihenfolge der Elemente lässt sich per Ziehen ändern. Sichtbar nur, wenn Star Citizen im Fenster- oder randlosen Modus läuft.
+Das Add-on „Overlay“ zeigt eine kleine Leiste, immer im Vordergrund. Du wählst die Elemente: Zone und Standort, Schiff und Fortbewegung, Mission mit Anzahl aktiver Missionen, Gruppe, Server (nur bei laufendem Star Citizen), Spielzeit, Rechtsgebiet, Quantum, letzter Bauplan und die letzten Ereignisse live aus der `Game.log`. Mit dem Add-on SC-Telemetrie kommen Kontostand und weitere Werte dazu, etwa Gesundheit, Sauerstoff, Geschwindigkeit, Höhe, G-Last, Schilde und Hülle.
 
-**Wie erreichen:** Einstellungen → Modul-Schalter „Overlay (Live-Status)" aktivieren (standardmäßig aus), danach Titelleisten-Symbol „Overlay einrichten".
+Der Scan-Modus liest die Signatur (RS-Wert) und den Missionstext per Tastenkürzel oder Controller-Button und zeigt, was dahinter steckt, etwa Gestein samt Anzahl. Dafür liest ein kleines Hilfsprogramm (`scdl-helfer.exe`) den Bildschirm. Virenscanner können es sperren, der SCDL meldet das dann. Position, Deckkraft und angezeigte Werte sind einstellbar, die Reihenfolge der Elemente lässt sich per Ziehen ändern. Die Suche (Strg + S) funktioniert auch im Overlay. Sichtbar nur, wenn Star Citizen im Fenster- oder randlosen Modus läuft.
+
+**Wie erreichen:** Einstellungen → „Module / Add-Ons“ → Add-on „Overlay“ installieren und einschalten (standardmäßig aus), danach Titelleisten-Symbol „Overlay einrichten“. Per Fernsteuerung: `--do=overlay`, `--do=scan`.
 
 ---
 
-## SC Telemetrie
+## SC-Telemetrie
 
 ### Live-Werte aus dem Spiel (Beta)
 
-<img width="1507" height="906" alt="SC Telemetrie: Live-Karten" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-live-karten.webp" />
+<img width="1507" height="906" alt="SC-Telemetrie: Live-Karten" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-live-karten.webp" />
 
-Liest die Telemetrie-Schnittstelle, die Star Citizen selbst auf deinem PC bereitstellt, und zeigt die Werte laufend an: Charakter (Gesundheit, Sauerstoff, Hunger, Durst, Körpertemperatur, Herzfrequenz, Umgebung), Schiff (Fahrwerk, VTOL, Licht, Geschwindigkeit, Höhe, Kurs, G-Kraft, Treibstoff, Boost), Systeme (Strom, Warnungen, Flugassistenten, Türen) und Waffen (Waffengruppe, Bereitschaft, Gegenmaßnahmen). Spieldateien und Spielspeicher bleiben unberührt, nichts geht ins Internet.
+Das Add-on „SC-Telemetrie“ liest die Telemetrie-Schnittstelle, die Star Citizen selbst auf deinem PC bereitstellt (nur lokal, `127.0.0.1`), und zeigt die Werte laufend an: Charakter (Gesundheit, Sauerstoff, Hunger, Durst, Körpertemperatur, Herzfrequenz, Umgebung), Schiff (Fahrwerk, VTOL, Licht, Geschwindigkeit, Höhe, Kurs, G-Kraft, Treibstoff, Boost), Systeme (Strom, Warnungen, Flugassistenten, Türen) und Waffen (Waffengruppe, Bereitschaft, Gegenmaßnahmen). Spieldateien und Spielspeicher bleiben unberührt, nichts geht ins Internet. Kontostand und Schiff liefert SC-Telemetrie auch an Overlay und Spielstatistik.
 
 - **Live-Karten:** große Karten mit Ring oder kompakte Mini-Karten. Liefert das Spiel einen Wert gerade nicht, etwa außerhalb des Schiffs, bleibt die Karte leer.
 - **Overlay:** Karten je Kategorie frei auf einem Abbild deines Bildschirms platzieren, sie rasten an Rändern und aneinander ein. Größe, Abstand, Deckkraft, Farben und Rahmen sind einstellbar. Das Overlay nimmt dem Spiel nie den Fokus, Klicks gehen durch. Mit „Vorschau“ auch ohne laufendes Spiel einrichten.
@@ -341,9 +400,17 @@ Liest die Telemetrie-Schnittstelle, die Star Citizen selbst auf deinem PC bereit
 - **Aktionen:** eine feste, kurze Liste von Schiffsbefehlen auslösen, etwa Licht, Fahrwerk, VTOL, Ping oder Sternenkarte. Aus per Vorgabe, kritische Befehle sind nicht dabei.
 - **Diagnose und Hilfe:** zeigt, ob die Telemetrie im Spiel eingeschaltet ist und Daten ankommen, und führt durch die häufigsten Ursachen. Die nötige Zeile in der `user.cfg` trägt der Launcher selbst ein.
 
-<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp"><img width="900" alt="SC Telemetrie: Overlay" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp" /></a>
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp"><img width="900" alt="SC-Telemetrie: Overlay" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp" /></a>
 
-**Wie erreichen:** Einstellungen → Reiter „Add-Ons“ → SC Telemetrie installieren, danach Titelleisten-Symbol „SC Telemetrie“.
+**Wie erreichen:** Einstellungen → „Module / Add-Ons“ → SC-Telemetrie installieren (standardmäßig aus), danach Titelleisten-Symbol „SC-Telemetrie“. Aktionen per Fernsteuerung: `--do=sc:<aktion>`.
+
+### Eigene App „SC Telemetry“ (Beta)
+
+Dieselbe Telemetrie gibt es auch als eigenständiges Programm, ohne den SCDL: mit Übersicht der Karten, Overlay und Tablet-Seite, wahlweise mit Start bei der Anmeldung im Tray. Die App hat ein eigenes Setup und aktualisiert sich selbst (Prüfsumme Pflicht, nur über `rjcncpt/scdl-releases`). Zeigt der SCDL gerade das Overlay, sperrt die App ihre Vorschau, damit nie zwei Overlays laufen.
+
+**Wie erreichen:** Setup `sc-telemetrie_setup.exe` von der [Release-Seite](https://github.com/rjcncpt/scdl-releases/releases/latest).
+
+Außerdem schreibt SC-Telemetrie auf Wunsch eine Zustandsdatei, die Geräte-Plugins (Loupedeck, Stream Deck) lesen.
 
 ---
 
@@ -353,17 +420,17 @@ Liest die Telemetrie-Schnittstelle, die Star Citizen selbst auf deinem PC bereit
 
 <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp"><img width="900" alt="Achsen & Kurven" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp" /></a>
 
-Stellt Totzone, Empfindlichkeit und Antwortkurven von Joysticks und Gamepads ein und zeigt Modifier-Übersichten aus der `actionmaps.xml`. Vor jedem Schreiben entsteht eine Sicherung. Läuft Star Citizen, warnt der Launcher. Eine Fehleranalyse misst Rauschen, Drift und hängende Tasten und erzeugt einen anonymisierten Bericht (Kopie für Discord oder ZIP).
+Das Add-on „Achsen & Kurven“ stellt Totzone, Empfindlichkeit und Antwortkurven von Joysticks und Gamepads ein und zeigt Modifier-Übersichten aus der `actionmaps.xml`. Vor jedem Schreiben entsteht eine Sicherung. Läuft Star Citizen, warnt der Launcher. Eine Fehleranalyse misst Rauschen, Drift und hängende Tasten und erzeugt einen anonymisierten Bericht (Kopie für Discord oder ZIP).
 
-**Wie erreichen:** Einstellungen → „Add-Ons“ → „Achsen & Kurven“ installieren (standardmäßig aus).
+**Wie erreichen:** Einstellungen → „Module / Add-Ons“ → „Achsen & Kurven“ installieren (standardmäßig aus).
 
 ### Tastenbelegung (Alpha)
 
 <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp"><img width="900" alt="Tastenbelegung" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp" /></a>
 
-Eigenes Fenster zum Ändern der Tastenbelegung per Tastendruck, inklusive Modifier-Kombinationen. Zeigt außerdem Eingabegeräte und die Joystick-Reihenfolge aus der `Game.log` und importiert auch CIGs Werkslayouts.
+Das Add-on „Tastenbelegung“ (braucht das Add-on „Achsen & Kurven“) öffnet ein eigenes Fenster zum Ändern der Tastenbelegung per Tastendruck, inklusive Modifier-Kombinationen und Halten. Es zeigt außerdem Eingabegeräte und die Joystick-Reihenfolge aus der `Game.log` und importiert auch CIGs Werkslayouts. Die **Tastaturkarte** zeigt zu jeder Taste, welche Funktionen sie im Spiel hat, mit deiner eigenen Belegung, als Fenster oder als Overlay über dem Spiel (`--do=keyboard`, auch `flight`, `foot`, `mining`).
 
-**Wie erreichen:** Einstellungen → „Add-Ons“ → „Tastenbelegung“ installieren (standardmäßig aus), danach Titelleisten-Symbol.
+**Wie erreichen:** Einstellungen → „Module / Add-Ons“ → „Tastenbelegung“ installieren (standardmäßig aus), danach Titelleisten-Symbol.
 
 ---
 
@@ -383,7 +450,7 @@ Verwischt persönliche Angaben: Pfade mit dem Windows-Namen, Charaktername und S
 
 Zeigt Vehikel, Pledges, Lackierungen, Ausrüstung und einzeln gekaufte Komponenten aus dem eigenen Hangar, mit Kennzahlen, Ausgaben je Jahr, Kaufverlauf und Steckbrief je Eintrag (Werte, Shops, Preise). Ausstattung lässt sich je Steckplatz tauschen, die Komponentenliste als HTML-Seite speichern.
 
-Die Daten kommen aus der Browser-Erweiterung **Star Citizen Hangar Extension** von **AlyxOne** ([Chrome](https://chromewebstore.google.com/detail/star-citizen-hangar-exten/jeoidbfcbdplammndhpflojejmpkjcfm), [Edge](https://microsoftedge.microsoft.com/addons/detail/agahppbhmogalnjlaolmjbbemlcjbioe), [Firefox](https://addons.mozilla.org/firefox/addon/star-citizen-hangar-extension/)). Der SCDL ruft RSI nicht selbst ab, er liest nur die exportierten Dateien; alles bleibt auf deinem PC.
+Die Daten kommen aus der Browser-Erweiterung **Star Citizen Hangar Extension** von **AlyxOne** ([Chrome](https://chromewebstore.google.com/detail/star-citizen-hangar-exten/jeoidbfcbdplammndhpflojejmpkjcfm), [Edge](https://microsoftedge.microsoft.com/addons/detail/agahppbhmogalnjlaolmjbbemlcjbioe), [Firefox](https://addons.mozilla.org/firefox/addon/star-citizen-hangar-extension/)). Der SCDL ruft dein RSI-Konto nicht selbst ab, er liest nur die exportierten Dateien; alles bleibt auf deinem PC. Nur die Schiffsbilder lädt er einmal je Bild von den RSI-Medienservern und legt sie lokal ab. Preise, Shops und Steckbriefe kommen aus dem Katalog des SCDL.
 
 **So kommt dein Hangar in den SCDL:**
 
@@ -424,7 +491,7 @@ Bewertet Hardware, Windows und die SC-Einstellungen eines Kanals und gibt Empfeh
 
 Findet Launcher-Funktionen, Einstellungen, Baupläne, Schiffe, Schiffsteile, Ausrüstung und Waren und beantwortet Fragen, etwa zu Wartung und Serverstatus. Der Rechner versteht Eingaben wie `3*32+24 scu` und rechnet SCU, cSCU und Kubikmeter um. Antwortkarten verlinken auf externe Seiten wie SPViewer, Erkul, UEX Corp und SC-Wiki. Die Ansicht wechselt zwischen eigener Seite und Popover.
 
-**Wie erreichen:** Lupe in der Titelleiste oder Strg + S.
+**Wie erreichen:** Lupe in der Titelleiste oder Strg + S. Im Overlay öffnet dieselbe Suche über dem Spiel. Per Fernsteuerung: `--do=search`.
 
 ---
 
@@ -434,9 +501,9 @@ Findet Launcher-Funktionen, Einstellungen, Baupläne, Schiffe, Schiffsteile, Aus
 
 <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp"><img width="900" alt="Add-ons" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp" /></a>
 
-Größere Zusatzmodule sind Add-ons: Startprogramme, Achsen & Kurven, Tastenbelegung, Overlay und SC Telemetrie. Sie sind standardmäßig aus, lassen sich im Setup wählen oder später nachinstallieren, entfernen und auf einen neuen Stand bringen. Alle übrigen Module (z. B. Spielstatistik, Cache Cleaner, Systeminfo, Hangar) sind im SCDL enthalten und einzeln abschaltbar.
+Größere Zusatzmodule sind Add-ons: Startprogramme, Achsen & Kurven, Tastenbelegung (braucht Achsen & Kurven), Overlay und SC-Telemetrie. Sie sind standardmäßig aus, lassen sich im Setup wählen oder später nachinstallieren, entfernen und auf einen neuen Stand bringen. Pakete kommen nur aus `rjcncpt/scdl-releases` und werden vor der Installation per Prüfsumme geprüft. Eine Kern-Änderung, die ein älteres Paket bricht, verlangt vorher das Add-on-Update. Alle übrigen Module (Spielstatistik, Cache Cleaner, Systeminfo, Hangar, PC-Check, Suche, Profil-Backup, Dashboard) sind im SCDL enthalten und einzeln abschaltbar.
 
-**Wie erreichen:** Einstellungen → Reiter „Add-Ons“.
+**Wie erreichen:** Einstellungen → „Module / Add-Ons“.
 
 ---
 
@@ -468,7 +535,7 @@ Zeigt die mitgelieferte Seite mit den Neuerungen dieser Version. Liegt im Progra
 
 ### Tray-Icon mit Ampelpunkt
 
-Zeigt den Gesamtstatus aller Kanäle direkt im Tray, auch wenn das Fenster geschlossen ist.
+Zeigt den Gesamtstatus aller Kanäle direkt im Tray, auch wenn das Fenster geschlossen ist. Das Menü bietet Update, RSI Launcher öffnen, Einstellungen, Liste erspielter Baupläne, Cache Cleaner, Streamer-Modus, Launcher-Update, Discord und Beenden.
 
 **Wie erreichen:** Immer sichtbar in der Windows-Taskleiste, sobald der Launcher läuft.
 
@@ -480,9 +547,15 @@ Die Launcher-Oberfläche selbst (nicht die Spielübersetzung) gibt es auf Deutsc
 
 ### Farbschema
 
-Sechs Themes: UEE dunkel, Schiefer, Vice, Graphit, Hoher Kontrast (maximale Farbkontraste) und UEE hell. Weitere Themes kann jeder per Pull Request als Datei beisteuern.
+Sechs Themes: UEE dunkel (Standard), Schiefer, Vice, Graphit, Hoher Kontrast (maximale Farbkontraste) und UEE hell. Weitere Themes kann jeder per Pull Request als Datei beisteuern.
 
 **Wie erreichen:** Einstellungen → „Erscheinungsbild".
+
+### Navigation und Hilfen
+
+Die Navigation liegt in der Titelleiste oder als Seitennavigation. Reihenfolge, Lage und Breite sind einstellbar. Ein Rundgang hebt Schritt für Schritt hervor, wofür die Symbole da sind. In jedem Fenster mit Spieldaten erklärt der Info-Knopf „Woher kommen die Daten?“, ob sie aus der Pipeline, aus SCMDB oder lokal aus der `Data.p4k` stammen. Warnungen erscheinen als Symbol in der Navigation, nur solange es etwas zu melden gibt, lange Vorgänge als Fortschritts-Chip in der Titelleiste.
+
+**Wie erreichen:** Einstellungen → „Darstellung“ → „Navigation“.
 
 ### Fenstergröße und Skalierung
 
@@ -492,13 +565,36 @@ Merkt sich Fensterposition und -größe, unterstützt Zoom-Stufen für unterschi
 
 ---
 
+## Fernsteuerung
+
+### Befehle für Stream Deck, Loupedeck und Co.
+
+Jede Aktion des SCDL lässt sich von außen auslösen, mit einem Programmstart und einer Zusatzangabe: `"…\SC Desktop Launcher.exe" --do=<befehl>`. Das geht mit jeder Taste, die ein Programm starten kann (Stream Deck, Loupedeck, Touch Portal, AutoHotkey, Aufgabenplanung), ohne Plugin. Läuft der SCDL schon, nimmt er den Befehl an, sonst startet er und führt ihn aus. Beispiele:
+
+| Befehl | Wirkung |
+|---|---|
+| `--do=show`, `--do=tray` | Fenster nach vorn, oder unsichtbar im Tray starten |
+| `--do=update`, `--do=check`, `--do=update-rsi` | Übersetzungen aktualisieren, nur prüfen, aktualisieren und danach den RSI Launcher öffnen |
+| `--do=backup` | Profil-Backup sofort |
+| `--do=bp-reinject`, `--do=log-scan` | Baupläne neu einbauen, Logs nach erspielten Bauplänen durchsuchen |
+| `--do=overlay`, `--do=scan`, `--do=search`, `--do=keyboard` | Overlay, Signatur-Scan, Suche, Tastaturkarte |
+| `--do=streamer` | Streamer-Modus umschalten |
+| `--do=sc:<aktion>` | Aktion im Spiel (nur mit SC-Telemetrie und eingeschalteten Aktionen) |
+| `--do=open:<ziel>[:<reiter>]` | Bereich oder Reiter des Launchers öffnen |
+
+Rückgabewerte für Skripte: 0 geklappt, 1 Fehler, 2 Update vorhanden (bei `check`), 3 Befehl falsch geschrieben, 4 Kanal nicht gefunden, 5 Modul aus oder Add-on fehlt, 6 SCDL läuft nicht, 7 SCDL kann gerade nicht. Alle Befehle schreibt `--do=list` aus.
+
+**Wie erreichen:** In der Konsole, im Stream-Deck-Eintrag „System → Öffnen“ oder in der Aufgabenplanung.
+
+---
+
 ## Kommandozeile und Diagnose
 
 ### Kommandozeilen-Modi
 
-Der Launcher lässt sich ohne Fenster und ohne Tray-Symbol per Kommandozeile steuern, etwa aus Batch-Skripten oder der Windows-Aufgabenplanung: `--update`, `--check`, `--bp-reinject` und `--log-scan` je Kanal (`live`/`hotfix`/`ptu`/`tech-preview`/`all`), außerdem `--version` und `--export-log`.
+Der Launcher lässt sich ohne Fenster und ohne Tray-Symbol per Kommandozeile steuern, etwa aus Batch-Skripten oder der Windows-Aufgabenplanung: `--update`, `--check`, `--bp-reinject` und `--log-scan` je Kanal (`live`/`hotfix`/`ptu`/`tech-preview`/`all`), außerdem `--version` und `--export-log`. Die neuere Schreibweise `--do=…` steht im Abschnitt Fernsteuerung.
 
-**Wie erreichen:** z. B. `scdlauncher_setup.exe --update=live,hotfix` oder `scdlauncher_setup.exe --check=all` in einer Konsole. Läuft der SCDL bereits, bricht der Aufruf ab statt in dieselben Dateien zu schreiben.
+**Wie erreichen:** z. B. `"SC Desktop Launcher.exe" --update=live,hotfix` oder `"SC Desktop Launcher.exe" --check=all` in einer Konsole (der Programmordner liegt üblicherweise unter `%LOCALAPPDATA%\Programs\sc-deutsch-launcher`). Läuft der SCDL bereits, nimmt er den Befehl an, statt in dieselben Dateien zu schreiben.
 
 ### Debug Console
 

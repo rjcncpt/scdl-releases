@@ -58,7 +58,7 @@ In the overlay you place cards per category freely on your screen and adjust the
   <a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-overlay.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-overlay.webp" width="900" alt="SC Telemetry: setting up the overlay"></a>
 </p>
 
-Install it under Settings → "Add-ons". Details: [docs/Features.en.md](docs/Features.en.md#sc-telemetry).
+Install it under Settings → "Modules / Add-ons". The telemetry is also available as a standalone app ("SC Telemetry") with its own setup. Details: [docs/Features.en.md](docs/Features.en.md#sc-telemetry).
 
 ## Key features at a glance
 
@@ -75,21 +75,23 @@ Ordered by what you see or use first in the launcher.
 | **Playtime statistics** | Evaluates the `Game.log` and shows playtime, ships, missions and other metrics. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-spielstatistiken.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-spielstatistiken.webp" width="160" alt="Playtime statistics"></a> |
 | **Troubleshooting** | Read-only system scan, path repair, and an error report as a ZIP for support. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-problemanalyse.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-problemanalyse.webp" width="160" alt="Troubleshooting"></a> |
 | **SC settings** | Graphics, display and upscaling options per channel, without starting the game. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-einstellungen.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-einstellungen.webp" width="160" alt="SC settings"></a> |
-| **Startup programs** | Starts your own programs or scripts together with the RSI Launcher or with Star Citizen. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp" width="160" alt="Startup programs"></a> |
+| **Startup programs (add-on)** | Starts your own programs or scripts together with the RSI Launcher or with Star Citizen. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp" width="160" alt="Startup programs"></a> |
 | **Cache Cleaner** | Deletes outdated shader and graphics driver caches with one click. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-cache-cleaner.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-cache-cleaner.webp" width="160" alt="Cache Cleaner"></a> |
 | **System info** | Shows hardware and graphics values clearly, exportable as a report. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-systeminfo.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-systeminfo.webp" width="160" alt="System info"></a> |
-| **Overlay (beta)** | A small bar above the game with live values from the `Game.log`: location, ship, movement, mission with the number of active missions, aUEC and income, server, playtime and recent events. Scan mode reads signatures with a hotkey. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-overlay.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-overlay.webp" width="160" alt="Overlay (beta)"></a> |
-| **SC Telemetry (beta)** | Live values from Star Citizen's telemetry: character, ship, systems and weapons as live cards, as an overlay on top of the game or in the browser of a tablet or phone. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-live-karten.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-live-karten.webp" width="160" alt="SC Telemetry (beta)"></a> |
-| **Axes & curves and Key bindings (alpha)** | Deadzone, sensitivity and curves per axis, plus key binding by key press, directly in the `actionmaps.xml`. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp" width="160" alt="Axes & curves and Key bindings (alpha)"></a> |
+| **Overlay (beta, add-on)** | A small bar above the game with live values from the `Game.log`: location, ship, movement, mission with the number of active missions, server, playtime and recent events. Account balance and more values come with SC Telemetry. Scan mode reads signatures and mission texts with a hotkey. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-overlay.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-overlay.webp" width="160" alt="Overlay (beta)"></a> |
+| **SC Telemetry (beta, add-on)** | Live values from Star Citizen's telemetry: character, ship, systems and weapons as live cards, as an overlay on top of the game or in the browser of a tablet or phone. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-live-karten.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sc-telemetrie-live-karten.webp" width="160" alt="SC Telemetry (beta)"></a> |
+| **Axes & curves and Key bindings (alpha, add-ons)** | Deadzone, sensitivity and curves per axis, plus key binding by key press, directly in the `actionmaps.xml`, and a keyboard map that shows what every key does in the game. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp" width="160" alt="Axes & curves and Key bindings (alpha)"></a> |
 | **Hangar** | Shows vehicles, pledges, paints and components from your own RSI hangar with spending, purchase history and a detail card per entry. Data from the [Star Citizen Hangar Extension](https://chromewebstore.google.com/detail/star-citizen-hangar-exten/jeoidbfcbdplammndhpflojejmpkjcfm) by **AlyxOne**. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp" width="160" alt="Hangar"></a> |
 | **PC check (beta)** | Rates hardware and SC settings, sets Vulkan, graphics quality, upscaling and frame rate limit on request, and every change can be undone. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp" width="160" alt="PC check (beta)"></a> |
 | **Search** | One search (Ctrl + S) for functions, blueprints, ships, parts and goods, with answer cards, server status and an SCU calculator. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp" width="160" alt="Search"></a> |
 | **Add-ons** | Startup programs, Axes & curves, Key bindings, Overlay and SC Telemetry can be chosen during setup or installed later. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp" width="160" alt="Add-ons"></a> |
 | **Accessibility** | Full keyboard use with visible focus, screen reader labels, reduced motion and the "High contrast" theme. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png" width="160" alt="Accessibility"></a> |
 | **Streamer mode** | Blurs personal details such as Windows username, character name and location in the launcher and in the overlay. | |
+| **Remote control** | Every action can be triggered with `--do=…`, for example from a Stream Deck or Loupedeck key: update, backup, overlay, scan, search and more. | |
+| **Statistics** | Patches, maintenance, outages and translation status at a glance, in the "Statistics" tab of the settings. | |
 | **Multilingual interface** | The launcher interface itself is available in German, English, Spanish, French, Italian and Russian. | |
 
-The complete list with screenshots and explanations is in **[docs/Features.en.md](docs/Features.en.md)**.
+The complete list with screenshots and explanations is in **[docs/Features.en.md](docs/Features.en.md)**. It also explains what belongs to the core, what is a module you can switch off, and what is installed afterwards as an add-on.
 
 ## Installation
 
@@ -105,10 +107,10 @@ After that, the launcher updates itself; a new manual download is normally not n
 |---|---|
 | **LIVE** | The public live server |
 | **HOTFIX** | Short-term patches for the live server, uses the same language source as LIVE |
-| **PTU** | Public Test Universe |
+| **PTU** | Public Test Universe, German texts with the rest in English |
 | **TECH-PREVIEW** | Technical preview |
 
-Each channel is detected, translated and updated separately.
+Each channel is detected, translated and updated separately. Blueprints exist for LIVE and HOTFIX.
 
 ## Third-party resources used
 
