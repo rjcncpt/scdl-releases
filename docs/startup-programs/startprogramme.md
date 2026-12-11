@@ -30,7 +30,7 @@ Diese Anleitung zeigt, wie du Einträge anlegst, welche Dateien laufen, wie du e
 ## Voraussetzungen
 
 - Windows 10 oder 11 mit dem SCDL
-- Add-on **Startprogramme**: Einstellungen → Reiter „Add-Ons“ → installieren, einschalten, speichern. Danach erscheint der Reiter „Startprogramme“.
+- Add-on **Startprogramme**: Einstellungen → „Module / Add-Ons“ → installieren, einschalten, speichern. Danach erscheint der Reiter „Startprogramme“.
 - Für Skript-Einstellungen (siehe [unten](#einstellungen-im-skript-beschreiben)): Add-on-Version 1.1.0 oder neuer
 - Für Python-Skripte: ein installiertes Python (`python.exe` oder `py.exe` im `PATH`). Der Platzhalter aus dem Microsoft Store zählt nicht.
 

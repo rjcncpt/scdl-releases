@@ -1,4 +1,4 @@
-<h1 align="center">SC Desktop Launcher & SC Telemetrie App</h1>
+<h1 align="center">SC Desktop Launcher & SC Telemetry App</h1>
 
 <p align="center">
   🌐 <strong>Deutsch</strong> · <a href="README.en.md">English</a>
@@ -48,9 +48,9 @@ Der SCDL ist seit dem 25. Dezember 2025 als deutsches Community-Projekt aktiv un
 
 Für alle, die die Spieltexte in Star Citizen mit sinnvollen Informationen wie Baupläne, Item-Zusatzangaben und mit einer Community-Übersetzung spielen wollen. Technisches Vorwissen braucht es dafür nicht: Der Ersteinrichtungs-Assistent findet die Installation, schlägt den passenden Kanal vor und richtet den Rest von selbst ein.
 
-## SC Telemetrie (Beta)
+## SC-Telemetrie (Beta)
 
-Star Citizen bringt eine eigene Telemetrie-Schnittstelle mit. SC Telemetrie liest sie und zeigt Gesundheit, Schiff, Systeme und Waffen live an: als Karten im Launcher, als Overlay über dem Spiel oder im Browser von Tablet und Telefon. Spieldateien und Spielspeicher bleiben unberührt, nichts geht ins Internet.
+Star Citizen bringt eine eigene Telemetrie-Schnittstelle mit. SC-Telemetrie liest sie und zeigt Gesundheit, Schiff, Systeme und Waffen live an: als Karten im Launcher, als Overlay über dem Spiel oder im Browser von Tablet und Telefon. Spieldateien und Spielspeicher bleiben unberührt, nichts geht ins Internet.
 
 Im Overlay platzierst du die Karten je Kategorie frei auf deinem Bildschirm und passt ihr Aussehen an. Klicks gehen durch ans Spiel.
 
@@ -58,7 +58,7 @@ Im Overlay platzierst du die Karten je Kategorie frei auf deinem Bildschirm und 
   <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-overlay.webp" width="900" alt="SC Telemetrie: Overlay einrichten"></a>
 </p>
 
-Installieren unter Einstellungen → „Add-Ons“. Alle Details: [docs/Features.md](docs/Features.md#sc-telemetrie).
+Installieren unter Einstellungen → „Module / Add-Ons“. Die Telemetrie gibt es auch als eigene App („SC Telemetry“) mit eigenem Setup. Alle Details: [docs/Features.md](docs/Features.md#sc-telemetrie).
 
 ## Kernfunktionen im Überblick
 
@@ -75,21 +75,23 @@ Reihenfolge nach dem, was man im Launcher zuerst sieht bzw. benutzt.
 | **Spielzeit-Statistik** | Wertet die `Game.log` aus und zeigt Spielzeit, Schiffe, Missionen und weitere Kennzahlen. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-spielstatistiken.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-spielstatistiken.webp" width="160" alt="Spielzeit-Statistik"></a> |
 | **Problembehandlung** | Read-only Systemscan, Pfad-Reparatur und Fehlerbericht als ZIP für den Support. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-problemanalyse.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-problemanalyse.webp" width="160" alt="Problembehandlung"></a> |
 | **SC-Einstellungen** | Grafik-, Anzeige- und Upscaling-Optionen je Kanal, ohne das Spiel zu starten. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-einstellungen.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-einstellungen.webp" width="160" alt="SC-Einstellungen"></a> |
-| **Startprogramme** | Startet eigene Programme oder Skripte zusammen mit dem RSI Launcher oder mit Star Citizen. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp" width="160" alt="Startprogramme"></a> |
+| **Startprogramme (Add-on)** | Startet eigene Programme oder Skripte zusammen mit dem RSI Launcher oder mit Star Citizen. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startprogramme.webp" width="160" alt="Startprogramme"></a> |
 | **Cache Cleaner** | Löscht veraltete Shader- und Grafiktreiber-Caches mit einem Klick. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-cache-cleaner.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-cache-cleaner.webp" width="160" alt="Cache Cleaner"></a> |
 | **Systeminfo** | Zeigt Hardware- und Grafikwerte übersichtlich an, exportierbar als Bericht. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-systeminfo.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-systeminfo.webp" width="160" alt="Systeminfo"></a> |
-| **Overlay (Beta)** | Kleine Leiste über dem Spiel mit Live-Werten aus der `Game.log`: Ort, Schiff, Fortbewegung, Mission mit Anzahl aktiver Missionen, aUEC und Einnahmen, Server, Spielzeit und letzte Ereignisse. Der Scan-Modus liest Signaturen per Tastenkürzel. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-overlay.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-overlay.webp" width="160" alt="Overlay (Beta)"></a> |
-| **SC Telemetrie (Beta)** | Live-Werte aus der Telemetrie von Star Citizen: Charakter, Schiff, Systeme und Waffen als Live-Karten, als Overlay über dem Spiel oder im Browser von Tablet und Telefon. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-live-karten.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-live-karten.webp" width="160" alt="SC Telemetrie (Beta)"></a> |
-| **Achsen & Kurven und Tastenbelegung (Alpha)** | Totzone, Empfindlichkeit und Kurven je Achse sowie Tastenbelegung per Tastendruck, direkt in der `actionmaps.xml`. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp" width="160" alt="Achsen & Kurven und Tastenbelegung (Alpha)"></a> |
+| **Overlay (Beta, Add-on)** | Kleine Leiste über dem Spiel mit Live-Werten aus der `Game.log`: Ort, Schiff, Fortbewegung, Mission mit Anzahl aktiver Missionen, Server, Spielzeit und letzte Ereignisse. Kontostand und weitere Werte kommen mit SC-Telemetrie dazu. Der Scan-Modus liest Signaturen und Missionstexte per Tastenkürzel. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-overlay.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-overlay.webp" width="160" alt="Overlay (Beta)"></a> |
+| **SC-Telemetrie (Beta, Add-on)** | Live-Werte aus der Telemetrie von Star Citizen: Charakter, Schiff, Systeme und Waffen als Live-Karten, als Overlay über dem Spiel oder im Browser von Tablet und Telefon. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-live-karten.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sc-telemetrie-live-karten.webp" width="160" alt="SC-Telemetrie (Beta)"></a> |
+| **Achsen & Kurven und Tastenbelegung (Alpha, Add-ons)** | Totzone, Empfindlichkeit und Kurven je Achse sowie Tastenbelegung per Tastendruck, direkt in der `actionmaps.xml`, dazu eine Tastaturkarte, die zeigt, was jede Taste im Spiel macht. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp" width="160" alt="Achsen & Kurven und Tastenbelegung (Alpha)"></a> |
 | **Hangar** | Zeigt Vehikel, Pledges, Lackierungen und Komponenten aus dem eigenen RSI-Hangar mit Ausgaben, Kaufverlauf und Steckbrief je Eintrag. Daten aus der [Star Citizen Hangar Extension](https://chromewebstore.google.com/detail/star-citizen-hangar-exten/jeoidbfcbdplammndhpflojejmpkjcfm) von **AlyxOne**. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp" width="160" alt="Hangar"></a> |
 | **PC-Check (Beta)** | Bewertet Hardware und SC-Einstellungen, setzt Vulkan, Grafikqualität, Upscaling und Bildratengrenze auf Wunsch selbst und macht jede Änderung rückgängig. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp" width="160" alt="PC-Check (Beta)"></a> |
 | **Suche** | Eine Suche (Strg + S) für Funktionen, Baupläne, Schiffe, Teile und Waren, mit Antwortkarten, Serverstatus und SCU-Rechner. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp" width="160" alt="Suche"></a> |
-| **Add-ons** | Startprogramme, Achsen & Kurven, Tastenbelegung, Overlay und SC Telemetrie lassen sich im Setup wählen oder später nachinstallieren. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp" width="160" alt="Add-ons"></a> |
+| **Add-ons** | Startprogramme, Achsen & Kurven, Tastenbelegung, Overlay und SC-Telemetrie lassen sich im Setup wählen oder später nachinstallieren. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp" width="160" alt="Add-ons"></a> |
 | **Barrierefreiheit** | Vollständige Tastaturbedienung mit sichtbarem Fokus, Screenreader-Beschriftungen, reduzierte Bewegung und das Theme „Hoher Kontrast“. | <a href="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png"><img src="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png" width="160" alt="Barrierefreiheit"></a> |
 | **Streamer-Modus** | Verwischt persönliche Angaben wie Windows-Name, Charaktername und Standort im Launcher und im Overlay. | |
+| **Fernsteuerung** | Alle Aktionen per `--do=…` auslösbar, etwa mit einer Stream-Deck- oder Loupedeck-Taste: Update, Backup, Overlay, Scan, Suche und mehr. | |
+| **Statistiken** | Patches, Wartungen, Störungen und Übersetzungsstände auf einen Blick, im Reiter „Statistiken“ der Einstellungen. | |
 | **Mehrsprachige Oberfläche** | Die Launcher-Oberfläche selbst gibt es auf Deutsch, Englisch, Spanisch, Französisch, Italienisch und Russisch. | |
 
-Die vollständige Liste mit Screenshots und Erklärung steht in **[docs/Features.md](docs/Features.md)**.
+Die vollständige Liste mit Screenshots und Erklärung steht in **[docs/Features.md](docs/Features.md)**. Dort ist auch beschrieben, was zum Kern gehört, was ein abschaltbares Modul ist und was als Add-on nachinstalliert wird.
 
 ## Installation
 
@@ -105,10 +107,10 @@ Der Launcher aktualisiert sich danach selbst, ein erneuter manueller Download is
 |---|---|
 | **LIVE** | Der öffentliche Live-Server |
 | **HOTFIX** | Kurzfristige Patches des Live-Servers, nutzt dieselbe Sprachquelle wie LIVE |
-| **PTU** | Public Test Universe |
+| **PTU** | Public Test Universe, deutsche Texte mit englischem Rest |
 | **TECH-PREVIEW** | Technische Vorschau |
 
-Jeder Kanal wird getrennt erkannt, übersetzt und aktualisiert.
+Jeder Kanal wird getrennt erkannt, übersetzt und aktualisiert. Baupläne gibt es für LIVE und HOTFIX.
 
 ## Verwendete Fremdressourcen
 
