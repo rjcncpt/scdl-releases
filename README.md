@@ -40,6 +40,12 @@ Star Citizen kommt ohne offizielle deutsche Übersetzung. Das bringt das Communi
 
 Er läuft neben dem RSI Launcher her, findet die Installation von selbst und behandelt **LIVE**, **HOTFIX**, **PTU** und **TECH-PREVIEW** als getrennte Baustellen. Einmal eingerichtet, merkt man vom Launcher im Alltag kaum noch etwas. Er hält die Übersetzung im Hintergrund am Laufen.
 
+## Spenden
+
+Spenden sind freiwillig. Wer spendet, bekommt dafür keine Vorteile: kein früherer Zugang, kein bevorzugter Support. Alle Funktionen bleiben für alle kostenlos.
+
+Diese Spenden werden weder von Roberts Space Industries (RSI) noch von Cloud Imperium Games (CIG) gesammelt oder gebilligt. Der SC Desktop Launcher ist ein inoffizielles Community-Projekt und wird weder von RSI noch von CIG unterstützt. Star Citizen ist eine Marke von Cloud Imperium Games.
+
 ## Herkunft des Namens
 
 Der SCDL ist seit dem 25. Dezember 2025 als deutsches Community-Projekt aktiv und hat zunächst ausschließlich die deutsche Übersetzung für Star Citizen installiert und aktuell gehalten. Später kamen die Baupläne hinzu und ab diesem Zeitpunkt war der Wunsch groß, den SCDL für internationale Nutzer zu öffnen. Der App-Name "SCDL" hieß ursprünglich "SC Deutsch Launcher". Mittlerweile deckt das Programm viele Sprachen und weit mehr als nur die Übersetzung ab, weshalb der ursprüngliche Name nicht mehr zum heutigen Funktionsumfang passt. Daher wurde die APP umbenannt in `SC Desktop Launcher`, damit der Kürzel (SCDL) bestehen bleiben kann.
@@ -131,5 +137,7 @@ Der SCDL selbst übersetzt nichts. Er lädt und installiert nur, was diese Proje
 Der SCDL ist ein inoffizielles, von der Community erstelltes Werkzeug. Es besteht keine Verbindung zu und keine Unterstützung durch Cloud Imperium Games oder Roberts Space Industries. Star Citizen und alle zugehörigen Namen und Marken sind Eigentum ihrer jeweiligen Rechteinhaber. Die Nutzung des Launchers erfolgt auf eigene Verantwortung.
 
 ## Lizenz
+
+© 2026 [rjcncpt](https://rjcncpt.de). Alle Rechte vorbehalten.
 
 Kein offizielles Cloud-Imperium-Games-Produkt. Star Citizen und alle zugehörigen Marken sind Eigentum von Cloud Imperium Games.
