@@ -97,6 +97,10 @@ Beim allerersten Start führt ein Assistent Schritt für Schritt durch die Einri
 
 Info-Spalte und Kacheln im Hauptfenster, das Erste, was man nach dem Start sieht. Zeigt auf einen Blick die wichtigsten Kennzahlen: Kanal-Status, letzte Backups, Spielzeit, Bauplan-Fortschritt und weitere frei wählbare Kacheln.
 
+Statt des Dashboards gibt es auch die Startseite „Fokus“: Kanal, Zustand, Start-Button, ein Ticker und wenige Kacheln. Umschalten unter Einstellungen → „Darstellung“ → „Erscheinungsbild“.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startseite-fokus.webp"><img width="900" alt="Startseite Fokus" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-startseite-fokus.webp" /></a>
+
 **Wie erreichen:** Hauptfenster → Reiter „Dashboard“. Welche Kacheln erscheinen und in welcher Reihenfolge, legt „Dashboard einrichten“ per Drag-and-drop fest (Widgets, Info-Spalte, Kanäle, Einstellungen).
 
 <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/18a14b93-0f47-4436-8044-cc4c7e812715" />
@@ -124,6 +128,8 @@ Wer eine ungewöhnliche Installation hat (z. B. auf einem Zweitlaufwerk oder üb
 <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/7abdd069-1763-47fb-94fa-1beabb7dfa90" />
 
 ### Sprachvarianten
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sprache-waehlen.webp"><img width="900" alt="Sprache wählen" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-sprache-waehlen.webp" /></a>
 
 Pro Kanal ist eine Übersetzungsquelle aktiv. Dahinter steht entweder eine Übersetzung aus dem Katalog (Deutsch, Deutsch+, Schwiizerdütsch, Français, Italiano, Português, 日本語, Українська, Englisch direkt aus der `Data.p4k`) oder eine selbst eingetragene https-Adresse oder Datei. Fremde Quellen sind mit Anbieter und Haftungshinweis gekennzeichnet. Installierte Sprachdateien hält der Launcher per Versionsabgleich (ETag) automatisch aktuell.
 
@@ -165,6 +171,8 @@ Ein Power-Schalter direkt am Kanal-Header, um eine Übersetzung schnell an- oder
 
 ### Bauplan-Patching in Missionstexte
 
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-injections-missionsdetails.webp"><img width="900" alt="Missionsdetails" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-injections-missionsdetails.webp" /></a>
+
 Neue Fahrzeuge und Waffen bringen oft Baupläne mit, deren Vorlagen-Texte noch nicht übersetzt sind. Der SCDL baut Bauplan- und Missionsdetails automatisch in die `global.ini` ein. Die Daten stammen von scmdb.net und werden automatisch aktualisiert. Das Fenster heißt „INI-Injections“ und hat die Reiter „Baupläne importieren“, „Baupläne scannen“, „Erspielte Baupläne“, „Missionsdetails“, „Item-Werte“ und „Strings“. Eine Liste aller Baupläne zeigt zu jedem die passenden Missionen. Baupläne, die es im Spiel nicht mehr gibt, bleiben sichtbar (rot) und zählen nicht mit.
 
 **Wie erreichen:** Läuft automatisch nach jedem Übersetzungs-Update. Manuell anstoßbar über Hauptfenster → „Baupläne" → „Neu einbauen".
@@ -178,6 +186,8 @@ Hält fest, welche Baupläne bereits erspielt wurden, damit deren Vorlagen-Texte
 **Wie erreichen:** Hauptfenster → „Baupläne" → Reiter „Erledigt".
 
 ### Erspielte Baupläne aus der Game.log einlesen
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-injections-bauplaene-scannen.webp"><img width="900" alt="Baupläne scannen" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-injections-bauplaene-scannen.webp" /></a>
 
 Scannt die `Game.log` nach Hinweisen auf erspielte Baupläne und trägt sie automatisch in die Erledigt-Liste ein, auch als Live-Mitschnitt während des Spielens.
 
@@ -280,6 +290,8 @@ Die gesammelten Daten lassen sich exportieren, etwa für eigene Auswertungen.
 ## Statistiken
 
 ### Patches, Wartungen und Störungen
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-einstellungen-statistiken.webp"><img width="900" alt="Statistiken" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-einstellungen-statistiken.webp" /></a>
 
 Der Reiter „Statistiken“ der Einstellungen zeigt, wann es SC-Patches, Wartungen und Störungen gab, wann die Übersetzung nachzog und wann SCDL-Updates erschienen. Dazu kommen lokale Zähler (Nutzung, Meilensteine). Die Daten stammen aus der RSI-Statusseite und dem INI-Repo und kommen mit dem Katalog-Abgleich, ohne eigene Abfrage. Die „Stabilität“ in der Spielstatistik nutzt dieselben Daten.
 
@@ -426,6 +438,8 @@ Das Add-on „Achsen & Kurven“ stellt Totzone, Empfindlichkeit und Antwortkurv
 
 ### Tastenbelegung (Alpha)
 
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastaturkarte.webp"><img width="900" alt="Tastaturkarte" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastaturkarte.webp" /></a>
+
 <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp"><img width="900" alt="Tastenbelegung" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp" /></a>
 
 Das Add-on „Tastenbelegung“ (braucht das Add-on „Achsen & Kurven“) öffnet ein eigenes Fenster zum Ändern der Tastenbelegung per Tastendruck, inklusive Modifier-Kombinationen und Halten. Es zeigt außerdem Eingabegeräte und die Joystick-Reihenfolge aus der `Game.log` und importiert auch CIGs Werkslayouts. Die **Tastaturkarte** zeigt zu jeder Taste, welche Funktionen sie im Spiel hat, mit deiner eigenen Belegung, als Fenster oder als Overlay über dem Spiel (`--do=keyboard`, auch `flight`, `foot`, `mining`).
@@ -467,6 +481,10 @@ Die Daten kommen aus der Browser-Erweiterung **Star Citizen Hangar Extension** v
 
 Ein neuer Import ersetzt den bisherigen Stand der jeweiligen Datei, es entsteht nichts doppelt. Schiffe, die du im Spiel gekauft hast, stehen nicht im Export und fehlen deshalb. Alternativ lässt sich der Hangar-Export von Fleetyards einlesen (nur Vehikel, ohne Pledges, Preise und Versicherung).
 
+Alternativ schickt die eigene Erweiterung „SC Hangar Sync“ den Hangar direkt an den SCDL, nur auf diesem Rechner.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar-import.webp"><img width="900" alt="Hangar einlesen" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar-import.webp" /></a>
+
 **Wie erreichen:** Titelleisten-Symbol „Hangar“, Daten über „Mehr“ → „Daten einlesen“.
 
 ---
@@ -502,6 +520,10 @@ Findet Launcher-Funktionen, Einstellungen, Baupläne, Schiffe, Schiffsteile, Aus
 <a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp"><img width="900" alt="Add-ons" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp" /></a>
 
 Größere Zusatzmodule sind Add-ons: Startprogramme, Achsen & Kurven, Tastenbelegung (braucht Achsen & Kurven), Overlay und SC-Telemetrie. Sie sind standardmäßig aus, lassen sich im Setup wählen oder später nachinstallieren, entfernen und auf einen neuen Stand bringen. Pakete kommen nur aus `rjcncpt/scdl-releases` und werden vor der Installation per Prüfsumme geprüft. Eine Kern-Änderung, die ein älteres Paket bricht, verlangt vorher das Add-on-Update. Alle übrigen Module (Spielstatistik, Cache Cleaner, Systeminfo, Hangar, PC-Check, Suche, Profil-Backup, Dashboard) sind im SCDL enthalten und einzeln abschaltbar.
+
+Daneben lassen sich eigene Mods laden. Freigegebene Mods stehen im Reiter „User-Mods“.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-user-mods.webp"><img width="900" alt="User-Mods" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-user-mods.webp" /></a>
 
 **Wie erreichen:** Einstellungen → „Module / Add-Ons“.
 
@@ -609,3 +631,7 @@ Mit F12 im Hauptfenster öffnet sich ein Selbsttest für System, Konfiguration, 
 Zeigt ein laufendes Protokoll der Launcher-Aktivitäten zur Fehlersuche.
 
 **Wie erreichen:** Debug-Fenster öffnen (siehe Problembehandlung / Support-Hinweise).
+
+---
+
+© 2026 [rjcncpt](https://rjcncpt.de)

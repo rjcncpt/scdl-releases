@@ -97,6 +97,10 @@ On the very first launch, a wizard guides you step by step through setup: interf
 
 Info column and tiles in the main window, the first thing you see after launch. Shows the most important metrics at a glance: channel status, latest backups, playtime, blueprint progress and other freely selectable tiles.
 
+Instead of the dashboard you can use the “Focus” start page: channel, state, start button, a ticker and a few tiles. Switch under Settings → “Appearance”.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-startseite-fokus.webp"><img width="900" alt="Focus start page" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-startseite-fokus.webp" /></a>
+
 **How to reach it:** Main window → "Dashboard" tab. Which tiles appear and in what order is set by "Set up dashboard" via drag and drop (widgets, info column, channels, settings).
 
 <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/18a14b93-0f47-4436-8044-cc4c7e812715" />
@@ -124,6 +128,8 @@ If you have an unusual installation (e.g. on a second drive or via a symlink), y
 <img width="1254" height="776" alt="image" src="https://github.com/user-attachments/assets/7abdd069-1763-47fb-94fa-1beabb7dfa90" />
 
 ### Language variants
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sprache-waehlen.webp"><img width="900" alt="Choose a language" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-sprache-waehlen.webp" /></a>
 
 One translation source is active per channel. Behind it is either a translation from the catalog (Deutsch, Deutsch+, Schwiizerdütsch, Français, Italiano, Português, 日本語, Українська, English directly from the `Data.p4k`) or an https address or file you enter yourself. Third-party sources are marked with the provider and a liability note. The launcher keeps installed language files up to date automatically through version comparison (ETag).
 
@@ -165,6 +171,8 @@ A power switch directly on the channel header to quickly turn a translation on o
 
 ### Blueprint patching into mission texts
 
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-injections-missionsdetails.webp"><img width="900" alt="Mission details" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-injections-missionsdetails.webp" /></a>
+
 New ships and weapons often come with blueprints whose template texts are not yet translated. The SCDL automatically builds blueprint and mission details into the `global.ini`. The data comes from scmdb.net and is updated automatically. The window is called "INI injections" and has the tabs "Import blueprints", "Scan blueprints", "Obtained blueprints", "Mission details", "Item values" and "Strings". A list of all blueprints shows the matching missions for each. Blueprints that no longer exist in the game stay visible (red) and do not count.
 
 **How to reach it:** Runs automatically after every translation update. Can be triggered manually via main window → "Blueprints" → "Rebuild".
@@ -178,6 +186,8 @@ Keeps track of which blueprints have already been obtained, so that their templa
 **How to reach it:** Main window → "Blueprints" → "Done" tab.
 
 ### Reading obtained blueprints from the Game.log
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-injections-bauplaene-scannen.webp"><img width="900" alt="Scan blueprints" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-injections-bauplaene-scannen.webp" /></a>
 
 Scans the `Game.log` for hints of obtained blueprints and automatically adds them to the Done list, also as a live recording while you play.
 
@@ -280,6 +290,8 @@ The collected data can be exported, for example for your own analyses.
 ## Statistics
 
 ### Patches, maintenance and outages
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-einstellungen-statistiken.webp"><img width="900" alt="Statistics" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-einstellungen-statistiken.webp" /></a>
 
 The "Statistics" tab in the settings shows when there were SC patches, maintenance and outages, when the translation caught up, and when SCDL updates appeared. Local counters (usage, milestones) are added. The data comes from the RSI status page and the INI repo and arrives with the catalog sync, without a request of its own. "Stability" in the game statistics uses the same data.
 
@@ -419,7 +431,7 @@ SC Telemetry can also write a state file on request, which device plugins (Loupe
 
 ### Axes, curves and error analysis (alpha)
 
-<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp"><img width="900" alt="Axes & curves" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-achsen-kurven.webp" /></a>
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-achsen-kurven.webp"><img width="900" alt="Axes & curves" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-achsen-kurven.webp" /></a>
 
 The "Axes & curves" add-on adjusts deadzone, sensitivity and response curves of joysticks and gamepads and shows modifier overviews from the `actionmaps.xml`. A backup is created before every write. If Star Citizen is running, the launcher warns you. An error analysis measures noise, drift and stuck keys and produces an anonymised report (copy for Discord or ZIP).
 
@@ -427,7 +439,9 @@ The "Axes & curves" add-on adjusts deadzone, sensitivity and response curves of 
 
 ### Key bindings (alpha)
 
-<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp"><img width="900" alt="Key bindings" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-tastenbelegung.webp" /></a>
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-tastaturkarte.webp"><img width="900" alt="Keyboard map" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-tastaturkarte.webp" /></a>
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-tastenbelegung.webp"><img width="900" alt="Key bindings" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-tastenbelegung.webp" /></a>
 
 The "Key bindings" add-on (needs the "Axes & curves" add-on) opens a separate window for changing key bindings by pressing a key, including modifier combinations and holds. It also shows input devices and the joystick order from the `Game.log`, and imports CIG's factory layouts as well. The **keyboard map** shows, for every key, which functions it has in the game, with your own bindings, as a window or as an overlay above the game (`--do=keyboard`, also `flight`, `foot`, `mining`).
 
@@ -447,7 +461,7 @@ Blurs personal details: paths containing the Windows username, character name an
 
 ### Your RSI hangar inside the SCDL
 
-<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp"><img width="900" alt="Hangar" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-hangar.webp" /></a>
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-hangar.webp"><img width="900" alt="Hangar" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-hangar.webp" /></a>
 
 Shows vehicles, pledges, paints, gear and individually bought components from your own hangar, with key figures, spending per year, purchase history and a detail card per entry (stats, shops, prices). Loadouts can be swapped per slot, and the component list can be saved as an HTML page.
 
@@ -468,6 +482,10 @@ The data comes from the browser extension **Star Citizen Hangar Extension** by *
 
 A new import replaces the previous data of that file, nothing is duplicated. Ships you bought in game are not part of the export and are therefore missing. Alternatively you can import the hangar export of Fleetyards (vehicles only, without pledges, prices and insurance).
 
+Alternatively, our own extension “SC Hangar Sync” sends the hangar straight to the SCDL, on this PC only.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-hangar-import.webp"><img width="900" alt="Import hangar" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-hangar-import.webp" /></a>
+
 **How to reach it:** Title bar icon "Hangar", load data via "More" → "Import data".
 
 ---
@@ -476,7 +494,7 @@ A new import replaces the previous data of that file, nothing is duplicated. Shi
 
 ### Check hardware and recommend settings (beta)
 
-<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp"><img width="900" alt="PC check" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-pc-check.webp" /></a>
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-pc-check.webp"><img width="900" alt="PC check" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-pc-check.webp" /></a>
 
 Rates hardware, Windows and the SC settings of a channel and gives recommendations. On request the launcher sets Vulkan, graphics quality, upscaling (DLSS or TSR) and the frame rate limit itself; everything else (power plan, page file, driver shader cache and more) is shown as a hint. Before applying, the SCDL creates a backup in Profile backup, and every change can be undone. Nothing is uploaded.
 
@@ -488,7 +506,7 @@ Rates hardware, Windows and the SC settings of a channel and gives recommendatio
 
 ### One search for everything
 
-<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp"><img width="900" alt="Search" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-suche.webp" /></a>
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-suche.webp"><img width="900" alt="Search" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-suche.webp" /></a>
 
 Finds launcher functions, settings, blueprints, ships, ship parts, gear and goods, and answers questions such as maintenance and server status. The calculator understands input like `3*32+24 scu` and converts SCU, cSCU and cubic metres. Answer cards link to external sites such as SPViewer, Erkul, UEX Corp and SC-Wiki. The view switches between a full page and a popover.
 
@@ -500,9 +518,13 @@ Finds launcher functions, settings, blueprints, ships, ship parts, gear and good
 
 ### Install extra features on demand
 
-<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp"><img width="900" alt="Add-ons" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-add-ons.webp" /></a>
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-add-ons.webp"><img width="900" alt="Add-ons" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-add-ons.webp" /></a>
 
 Larger extra modules are add-ons: Startup programs, Axes & curves, Key bindings (needs Axes & curves), Overlay and SC Telemetry. They are off by default, can be chosen during setup or installed later, removed and updated. Packages come only from `rjcncpt/scdl-releases` and are checked against a checksum before installation. A core change that would break an older package requires the add-on update first. All other modules (playtime statistics, Cache Cleaner, System info, Hangar, PC check, Search, Profile backup, Dashboard) are built into the SCDL and can be switched off individually.
+
+You can also load your own mods. Approved mods are listed in the “User mods” tab.
+
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-user-mods.webp"><img width="900" alt="User mods" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-user-mods.webp" /></a>
 
 **How to reach it:** Settings → "Modules / Add-ons".
 
@@ -516,7 +538,7 @@ All dialogs keep the focus and give it back afterwards, buttons, dashboard tiles
 
 **How to reach it:** Keyboard use is always on.
 
-<a href="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png"><img width="900" alt="High contrast theme" src="https://www.sc-deutsch-launcher.de/img/screenshots/themes/hoher-kontrast.png" /></a>
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/themes/eng/hoher-kontrast.png"><img width="900" alt="High contrast theme" src="https://www.sc-deutsch-launcher.de/img/screenshots/themes/eng/hoher-kontrast.png" /></a>
 
 ---
 
@@ -528,7 +550,7 @@ Shows the bundled page with the changes in this version. It is part of the progr
 
 **How to reach it:** Appears once by itself after an update; any time via the bell in the title bar.
 
-<a href="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-was-ist-neu.webp"><img width="900" alt="What's new" src="https://www.sc-deutsch-launcher.de/img/screenshots/scdl-was-ist-neu.webp" /></a>
+<a href="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-was-ist-neu.webp"><img width="900" alt="What's new" src="https://www.sc-deutsch-launcher.de/img/screenshots/eng/scdl-was-ist-neu.webp" /></a>
 
 ---
 
@@ -610,3 +632,7 @@ Pressing F12 in the main window opens a self-test for system, configuration, pat
 Shows a running log of launcher activity for troubleshooting.
 
 **How to reach it:** Open the debug window (see Troubleshooting / support notes).
+
+---
+
+© 2026 [rjcncpt](https://rjcncpt.de)
