@@ -17,5 +17,13 @@
     "link": "https://www.sc-deutsch-launcher.de",
     "linkText": { "de": "Mehr dazu", "en": "Read more" }
   },
-  "meldungen": []
+  "meldungen": [
+    {
+      "id": "2026-12-23-test1",
+      "titel": { "de": "Kurzer Titel", "en": "Short title" },
+      "text": { "de": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.", "en": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua." },
+      "link": "https://www.sc-deutsch-launcher.de",
+      "linkText": { "de": "Mehr dazu", "en": "Read more" }
+    }
+  ]
 }
