@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "_hilfe": [
+    "Neue Meldung: Block aus _vorlage nach meldungen kopieren und anpassen. Pflicht sind nur id und titel.",
+    "id: eindeutig. Gleiche id = gilt als gelesen. Neue id = erscheint bei allen noch einmal.",
+    "ab / bis: optional, mit Zeitzone, z. B. 2026-12-24T18:00:00+01:00",
+    "stufe: info oder warn. titel/text: Text oder je Sprache { de, en, es, fr, it, ru }; fehlt eine Sprache, gilt en, dann de.",
+    "link, linkText, minVersion, maxVersion: optional. link nur https. Der Launcher zeigt höchstens 5 Meldungen, die ersten in der Liste."
+  ],
+  "_vorlage": {
+    "id": "2026-12-24-beispiel",
+    "stufe": "info",
+    "ab": "2026-12-24T18:00:00+01:00",
+    "bis": "2026-12-31T23:59:00+01:00",
+    "titel": { "de": "Kurzer Titel", "en": "Short title" },
+    "text": { "de": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.", "en": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua." },
+    "link": "https://www.sc-deutsch-launcher.de",
+    "linkText": { "de": "Mehr dazu", "en": "Read more" }
+  },
+  "meldungen": []
+}
