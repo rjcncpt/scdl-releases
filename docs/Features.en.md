@@ -407,7 +407,11 @@ Scan mode reads the signature (RS value) and the mission text with a hotkey or c
 
 The "SC Telemetry" add-on reads the telemetry interface that Star Citizen itself provides on your PC (local only, `127.0.0.1`) and shows the values continuously: character (health, oxygen, hunger, thirst, body temperature, heart rate, environment), ship (landing gear, VTOL, lights, speed, altitude, heading, G-force, fuel, boost), systems (power, warnings, flight assists, doors) and weapons (weapon group, readiness, countermeasures). Game files and game memory stay untouched, nothing goes to the internet. SC Telemetry also feeds account balance and ship to the overlay and the game statistics.
 
-- **Live cards:** large cards with a ring or compact mini cards. If the game is not sending a value right now, for example outside a ship, the card stays empty.
+- **Live cards:** cards in the tabs on foot, vehicle, weapons and technical, as large or mini cards. If the game is not sending a value right now, for example outside a ship, the card stays empty.
+- **Presets:** create, duplicate, export and import as many overlay layouts as you like. A preset bound to a ship appears by itself when you board it.
+- **PID menu:** honeycomb menu over the game for commands you place in fixed slots, on a screen of your choice.
+- **Event notices:** reports, among other things, new contract objectives, completed contracts, CrimeStat changes and places you enter.
+- **Game options:** time between two telemetry frames and the game's debug statistics, stored in the `user.cfg`.
 - **Overlay:** place cards per category freely on an image of your screen; they snap to edges and to each other. Size, spacing, opacity, colours and borders are adjustable. The overlay never takes focus from the game, clicks pass through. With "Preview" you can set it up without the game running.
 - **Tablet or phone:** view the values in the browser of a device on your home network, connected by QR code and access key, view only. Off by default.
 - **Actions:** trigger a fixed, short list of ship commands such as lights, landing gear, VTOL, ping or star map. Off by default, critical commands are not included.
@@ -570,7 +574,7 @@ The launcher interface itself (not the in-game translation) is available in Germ
 
 ### Color scheme
 
-Six themes: UEE dark (default), Slate, Vice, Graphite, High contrast (maximum colour contrast) and UEE light. Anyone can contribute more themes as a file via pull request.
+Seven themes: UEE dark (default), Nordhaus, Slate, Vice, Graphite, High contrast (maximum colour contrast) and UEE light. Anyone can contribute more themes as a file via pull request.
 
 **How to reach it:** Settings → "Appearance".
 
@@ -579,6 +583,12 @@ Six themes: UEE dark (default), Slate, Vice, Graphite, High contrast (maximum co
 The navigation sits in the title bar or as a side navigation. Order, position and width are adjustable. A tour highlights step by step what each icon is for. In every window with game data, the info button "Where does the data come from?" explains whether it comes from the pipeline, from SCMDB or locally from the `Data.p4k`. Warnings appear as an icon in the navigation, only while there is something to report; long tasks appear as a progress chip in the title bar.
 
 **How to reach it:** Settings → "Appearance" → "Navigation".
+
+### Settings and notices
+
+Changes in the settings apply immediately, without a "Save" button. When a new module or add-on arrives, a short notice introduces it and lets you switch it on right there.
+
+**How to reach it:** Settings; the notice appears by itself.
 
 ### Window size and scaling
 

@@ -72,7 +72,7 @@
   "suche.teil.keinPreis": "no shop known",
   "suche.gruppe.aus": "Also fits, but turned off",
   "suche.k.gesamt": "Total",
-  "suche.k.posten": "Items",
+  "suche.k.posten": "Quantity",
   "suche.k.ware": "Commodity",
   "suche.k.verschiedene": "{0} different",
   "suche.k.ohnePreis": "No price",
@@ -257,9 +257,7 @@
   "suche.syn.game-tracking.gt-pane-quanten": "quantum jump qt travel",
   "suche.syn.game-tracking.gt-pane-medizin": "medical death died injured",
   "suche.syn.game-tracking.gt-pane-sessions": "crash 30k session connection",
-  "suche.syn.overlay-leiste": "overlay ingame bar",
-  "suche.syn.overlay-leiste.il-pane-scan": "mining ore signature rs radar scan",
-  "suche.syn.overlay-leiste.il-pane-kscan": "auec money balance credits",
+  "suche.syn.sc-telemetrie.tel-pane-leiste": "overlay ingame bar mining ore signature rs radar scan",
   "suche.syn.hangar": "fleet ships pledge chrome extension components prices shop",
   "suche.syn.joysticks": "joystick hotas stick deadzone curve drift joysticks",
   "suche.syn.bindings": "key keys binding keybind controls bindings",
@@ -327,5 +325,6 @@
   "suche.frage.server.woerter": "server down offline outage status",
   "suche.frage.wartung": "When is the next maintenance?",
   "suche.frage.wartung.text": "The search shows the ongoing or next announced maintenance from the RSI status page. It arrives with the catalog sync, on first start only after that.",
-  "suche.frage.wartung.woerter": "maintenance downtime patch"
+  "suche.frage.wartung.woerter": "maintenance downtime patch",
+  "suche.syn.settings.pane-maskottchen": "pixel pet tamagotchi reputation giveaway"
 }

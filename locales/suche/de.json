@@ -257,9 +257,7 @@
   "suche.syn.game-tracking.gt-pane-quanten": "quantum quantensprung qt reise",
   "suche.syn.game-tracking.gt-pane-medizin": "medizin tod sterben verletzt",
   "suche.syn.game-tracking.gt-pane-sessions": "absturz crash 30k sitzung verbindung",
-  "suche.syn.overlay-leiste": "overlay ingame leiste einblenden",
-  "suche.syn.overlay-leiste.il-pane-scan": "mining erz signatur rs radar scannen",
-  "suche.syn.overlay-leiste.il-pane-kscan": "auec geld kontostand credits",
+  "suche.syn.sc-telemetrie.tel-pane-leiste": "overlay ingame leiste einblenden mining erz signatur rs radar scannen",
   "suche.syn.hangar": "flotte schiffe pledge chrome erweiterung komponenten preise shop",
   "suche.syn.joysticks": "joystick hotas stick totzone deadzone kurve drift joysticks",
   "suche.syn.bindings": "taste tasten belegung keybind steuerung bindings",
@@ -327,5 +325,6 @@
   "suche.frage.server.woerter": "server down offline störung ausfall status",
   "suche.frage.wartung": "Wann ist die nächste Wartung?",
   "suche.frage.wartung.text": "Die Suche zeigt dazu die laufende oder nächste angekündigte Wartung der RSI-Statusseite. Der Stand kommt mit dem Katalog-Abgleich, beim ersten Start erst danach.",
-  "suche.frage.wartung.woerter": "wartung downtime maintenance patch"
+  "suche.frage.wartung.woerter": "wartung downtime maintenance patch",
+  "suche.syn.settings.pane-maskottchen": "pixelfigur haustier tamagotchi reputation giveaway"
 }

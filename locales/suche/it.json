@@ -72,7 +72,7 @@
   "suche.teil.keinPreis": "nessun negozio noto",
   "suche.gruppe.aus": "Corrisponde, ma è disattivato",
   "suche.k.gesamt": "Totale",
-  "suche.k.posten": "Pezzi",
+  "suche.k.posten": "Quantità",
   "suche.k.ware": "Merce",
   "suche.k.verschiedene": "{0} diversi",
   "suche.k.ohnePreis": "Senza prezzo",
@@ -257,9 +257,7 @@
   "suche.syn.game-tracking.gt-pane-quanten": "quantum salto quantico qt viaggio",
   "suche.syn.game-tracking.gt-pane-medizin": "medicina morte morire ferito",
   "suche.syn.game-tracking.gt-pane-sessions": "crash 30k sessione connessione",
-  "suche.syn.overlay-leiste": "overlay ingame barra mostrare",
-  "suche.syn.overlay-leiste.il-pane-scan": "mining minerale firma rs radar scansione ore signature",
-  "suche.syn.overlay-leiste.il-pane-kscan": "auec denaro soldi saldo crediti",
+  "suche.syn.sc-telemetrie.tel-pane-leiste": "overlay ingame barra mostrare mining minerale firma rs radar scansione ore signature",
   "suche.syn.hangar": "flotta navi pledge chrome estensione componenti prezzi negozio",
   "suche.syn.joysticks": "joystick hotas stick zona morta curva deriva drift deadzone joysticks",
   "suche.syn.bindings": "tasto tasti assegnazione scorciatoia comandi keybind bindings",
@@ -327,5 +325,6 @@
   "suche.frage.server.woerter": "server down offline disservizio stato",
   "suche.frage.wartung": "Quando è la prossima manutenzione?",
   "suche.frage.wartung.text": "La ricerca mostra la manutenzione in corso o la prossima annunciata sulla pagina di stato RSI. Arriva con la sincronizzazione del catalogo; al primo avvio, solo dopo.",
-  "suche.frage.wartung.woerter": "manutenzione downtime patch"
+  "suche.frage.wartung.woerter": "manutenzione downtime patch",
+  "suche.syn.settings.pane-maskottchen": "figura animale tamagotchi reputazione premio"
 }

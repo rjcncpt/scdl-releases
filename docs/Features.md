@@ -406,7 +406,11 @@ Der Scan-Modus liest die Signatur (RS-Wert) und den Missionstext per Tastenkürz
 
 Das Add-on „SC-Telemetrie“ liest die Telemetrie-Schnittstelle, die Star Citizen selbst auf deinem PC bereitstellt (nur lokal, `127.0.0.1`), und zeigt die Werte laufend an: Charakter (Gesundheit, Sauerstoff, Hunger, Durst, Körpertemperatur, Herzfrequenz, Umgebung), Schiff (Fahrwerk, VTOL, Licht, Geschwindigkeit, Höhe, Kurs, G-Kraft, Treibstoff, Boost), Systeme (Strom, Warnungen, Flugassistenten, Türen) und Waffen (Waffengruppe, Bereitschaft, Gegenmaßnahmen). Spieldateien und Spielspeicher bleiben unberührt, nichts geht ins Internet. Kontostand und Schiff liefert SC-Telemetrie auch an Overlay und Spielstatistik.
 
-- **Live-Karten:** große Karten mit Ring oder kompakte Mini-Karten. Liefert das Spiel einen Wert gerade nicht, etwa außerhalb des Schiffs, bleibt die Karte leer.
+- **Live-Karten:** Karten in den Reitern Zu Fuß, Vehikel, Waffen und Technisches, wahlweise groß oder als Mini-Karten. Liefert das Spiel einen Wert gerade nicht, etwa außerhalb des Schiffs, bleibt die Karte leer.
+- **Presets:** beliebig viele Anordnungen des Overlays anlegen, duplizieren, exportieren und importieren. Ein an ein Schiff gebundenes Preset erscheint von selbst, sobald du einsteigst.
+- **PID-Menü:** Wabenmenü über dem Spiel für Befehle, die du selbst auf feste Plätze legst, auf einem Bildschirm deiner Wahl.
+- **Hinweise zu Ereignissen:** meldet unter anderem neue Missionsziele, erledigte Missionen, CrimeStat-Änderungen und betretene Orte.
+- **Spieloptionen:** Abstand zwischen zwei Telemetrie-Frames und die Debug-Statistik des Spiels, gespeichert in der `user.cfg`.
 - **Overlay:** Karten je Kategorie frei auf einem Abbild deines Bildschirms platzieren, sie rasten an Rändern und aneinander ein. Größe, Abstand, Deckkraft, Farben und Rahmen sind einstellbar. Das Overlay nimmt dem Spiel nie den Fokus, Klicks gehen durch. Mit „Vorschau“ auch ohne laufendes Spiel einrichten.
 - **Tablet oder Telefon:** die Werte im Browser eines Geräts im Heimnetz ansehen, verbunden per QR-Code und Zugangsschlüssel, nur zum Ansehen. Aus per Vorgabe.
 - **Aktionen:** eine feste, kurze Liste von Schiffsbefehlen auslösen, etwa Licht, Fahrwerk, VTOL, Ping oder Sternenkarte. Aus per Vorgabe, kritische Befehle sind nicht dabei.
@@ -569,7 +573,7 @@ Die Launcher-Oberfläche selbst (nicht die Spielübersetzung) gibt es auf Deutsc
 
 ### Farbschema
 
-Sechs Themes: UEE dunkel (Standard), Schiefer, Vice, Graphit, Hoher Kontrast (maximale Farbkontraste) und UEE hell. Weitere Themes kann jeder per Pull Request als Datei beisteuern.
+Sieben Themes: UEE dunkel (Standard), Nordhaus, Schiefer, Vice, Graphit, Hoher Kontrast (maximale Farbkontraste) und UEE hell. Weitere Themes kann jeder per Pull Request als Datei beisteuern.
 
 **Wie erreichen:** Einstellungen → „Erscheinungsbild".
 
@@ -578,6 +582,12 @@ Sechs Themes: UEE dunkel (Standard), Schiefer, Vice, Graphit, Hoher Kontrast (ma
 Die Navigation liegt in der Titelleiste oder als Seitennavigation. Reihenfolge, Lage und Breite sind einstellbar. Ein Rundgang hebt Schritt für Schritt hervor, wofür die Symbole da sind. In jedem Fenster mit Spieldaten erklärt der Info-Knopf „Woher kommen die Daten?“, ob sie aus der Pipeline, aus SCMDB oder lokal aus der `Data.p4k` stammen. Warnungen erscheinen als Symbol in der Navigation, nur solange es etwas zu melden gibt, lange Vorgänge als Fortschritts-Chip in der Titelleiste.
 
 **Wie erreichen:** Einstellungen → „Darstellung“ → „Navigation“.
+
+### Einstellungen und Hinweise
+
+Änderungen in den Einstellungen gelten sofort, ohne „Speichern“. Kommt ein neues Modul oder Add-on dazu, stellt ein kurzer Hinweis es vor und lässt sich direkt einschalten.
+
+**Wie erreichen:** Einstellungen; der Hinweis erscheint von selbst.
 
 ### Fenstergröße und Skalierung
 

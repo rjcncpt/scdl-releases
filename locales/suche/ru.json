@@ -72,7 +72,7 @@
   "suche.teil.keinPreis": "магазин неизвестен",
   "suche.gruppe.aus": "Подходит, но выключено",
   "suche.k.gesamt": "Итого",
-  "suche.k.posten": "Штук",
+  "suche.k.posten": "Количество",
   "suche.k.ware": "Товар",
   "suche.k.verschiedene": "{0} разных",
   "suche.k.ohnePreis": "Без цены",
@@ -257,9 +257,7 @@
   "suche.syn.game-tracking.gt-pane-quanten": "quantum квантовый прыжок qt перелёт",
   "suche.syn.game-tracking.gt-pane-medizin": "медицина смерть умер ранен",
   "suche.syn.game-tracking.gt-pane-sessions": "вылет crash 30k сессия соединение",
-  "suche.syn.overlay-leiste": "overlay ingame панель показать",
-  "suche.syn.overlay-leiste.il-pane-scan": "добыча руда сигнатура rs радар сканирование mining ore signature",
-  "suche.syn.overlay-leiste.il-pane-kscan": "auec деньги баланс кредиты",
+  "suche.syn.sc-telemetrie.tel-pane-leiste": "overlay ingame панель показать добыча руда сигнатура rs радар сканирование mining ore signature",
   "suche.syn.hangar": "флот корабли pledge chrome расширение компоненты цены магазин",
   "suche.syn.joysticks": "джойстик hotas стик мёртвая зона кривая дрейф drift deadzone joysticks",
   "suche.syn.bindings": "клавиша клавиши назначение управление keybind bindings",
@@ -327,5 +325,6 @@
   "suche.frage.server.woerter": "сервер сбой лежат down offline статус",
   "suche.frage.wartung": "Когда следующее обслуживание?",
   "suche.frage.wartung.text": "Поиск показывает текущее или следующее объявленное обслуживание со страницы статуса RSI. Данные приходят с синхронизацией каталога, при первом запуске только после неё.",
-  "suche.frage.wartung.woerter": "обслуживание техработы downtime патч"
+  "suche.frage.wartung.woerter": "обслуживание техработы downtime патч",
+  "suche.syn.settings.pane-maskottchen": "питомец тамагочи репутация розыгрыш"
 }

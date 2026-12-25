@@ -72,7 +72,7 @@
   "suche.teil.keinPreis": "aucune boutique connue",
   "suche.gruppe.aus": "Correspond aussi, mais désactivé",
   "suche.k.gesamt": "Total",
-  "suche.k.posten": "Pièces",
+  "suche.k.posten": "Quantité",
   "suche.k.ware": "Marchandise",
   "suche.k.verschiedene": "{0} différents",
   "suche.k.ohnePreis": "Sans prix",
@@ -257,9 +257,7 @@
   "suche.syn.game-tracking.gt-pane-quanten": "quantum saut quantique qt voyage",
   "suche.syn.game-tracking.gt-pane-medizin": "médecine medecine mort mourir blessé blesse",
   "suche.syn.game-tracking.gt-pane-sessions": "plantage crash 30k session connexion",
-  "suche.syn.overlay-leiste": "overlay ingame barre afficher",
-  "suche.syn.overlay-leiste.il-pane-scan": "minage minerai signature rs radar scanner mining ore",
-  "suche.syn.overlay-leiste.il-pane-kscan": "auec argent solde crédits credits",
+  "suche.syn.sc-telemetrie.tel-pane-leiste": "overlay ingame barre afficher minage minerai signature rs radar scanner mining ore",
   "suche.syn.hangar": "flotte vaisseaux pledge chrome extension composants prix boutique",
   "suche.syn.joysticks": "joystick hotas stick zone morte courbe dérive derive drift deadzone joysticks",
   "suche.syn.bindings": "touche touches attribution raccourci commandes keybind bindings",
@@ -327,5 +325,6 @@
   "suche.frage.server.woerter": "serveur panne down offline incident statut",
   "suche.frage.wartung": "Quand est la prochaine maintenance ?",
   "suche.frage.wartung.text": "La recherche affiche la maintenance en cours ou la prochaine annoncée sur la page d’état RSI. Elle arrive avec la synchronisation du catalogue ; au premier démarrage, seulement après.",
-  "suche.frage.wartung.woerter": "maintenance downtime patch"
+  "suche.frage.wartung.woerter": "maintenance downtime patch",
+  "suche.syn.settings.pane-maskottchen": "personnage animal tamagotchi réputation cadeau"
 }
